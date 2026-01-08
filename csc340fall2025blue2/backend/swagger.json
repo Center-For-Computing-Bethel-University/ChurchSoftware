@@ -1,0 +1,36 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "Donation Tracker API",
+    "description": "",
+    "version": "0.1.9"
+  },
+  "servers": [
+    {
+      "url": "http://localhost:3010/api/v1",
+      "description": ""
+    }
+  ],
+  "paths": {
+    "/donations": {
+      "get": {
+        "summary": "Returns a list of donations.",
+        "responses": {
+          "200": {
+            "description": "A JSON array of donation data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+/*****************************************************************************
+ * Author:        Lizzie Williams
+ * Modifier(s):   Lizzie Williams
+ * Project:       Church donation system
+ * Component:     CSS components page
+ * Purpose:       Format the items that the user interacts with on both
+ *                 the homepage and retrieval page
+ ****************************************************************************/
+@import "tailwindcss";
+.headerleft{
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: bold;
+    font-size: 20pt;
+}
+
+.headerright{
+    text-align: right;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: bold;
+    font-size: 20pt;
+}
+.headercenter{
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: bold;
+    font-size: 20pt;
+}
+
+.bodytextleft{
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 16pt;
+}
+
+body{
+
+    background-color: whitesmoke;
+}
+
+#dataenter {
+  display: flex;
+  width: 400px;
+  height: 64px;
+  padding: 13px 12px;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+#dataenter input{
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    border: 3px solid black;
+    background-color: white;
+    border-radius: 25px;
+
+}
+
+#dropdown{
+  display: flex;
+  width: 300px;
+  height: 60px;
+  padding: 13px 12px;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.button {
+    width: 400px;
+    margin-right: auto;
+    align-items: left;
+}
+
+.button ul li{
+    list-style-type: none;
+    border: 2px solid black;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    
+}
+
+.buttonfont{
+    font-weight: bold;
+}
+
+.button ul li:hover{
+    background-color: grey;
+}

@@ -1,0 +1,1001 @@
+projid,weeknum,amount,bugid,exid,extype,donid,date,purpose,type,giverid,name,bussid,famid,fathername,mothername
+2,10,23378,101,204,Food for Pantry,304,11/18/2025,Building Fund,Business,403,Lorry Florence,501,601,Humfrid,Lorry
+3,7,6033,103,204,Construction Materials,304,12/7/2025,Youth Ministry Support,Individual,401,Frederico Maryott,502,601,Erv,Frederico
+1,11,17428,102,201,Musical Equipment,303,11/26/2025,General Church Support,Business,402,Tanhya Signoret,502,601,Giulio,Tanhya
+3,12,5089,103,203,Food for Pantry,303,11/19/2025,Building Fund,Business,404,Keir Baud,501,601,Rayner,Keir
+1,11,9594,103,203,Retreat Center Rental,303,12/3/2025,Food Pantry,Business,401,Garrott Ashwood,502,601,Salim,Garrott
+2,10,15787,101,201,Musical Equipment,301,10/14/2025,Building Fund,Business,403,Marilyn Verny,502,601,Kimberley,Marilyn
+3,9,22729,101,202,Construction Materials,301,12/17/2025,Building Fund,Individual,402,Madelon Skeleton,501,601,Thibaud,Madelon
+2,11,16624,102,202,Musical Equipment,302,11/5/2025,Building Fund,Individual,404,Lacey Dufour,501,601,Hilarius,Lacey
+3,9,6701,103,203,Food for Pantry,302,10/4/2025,Food Pantry,Business,401,Valry Wallhead,502,601,Jillana,Valry
+1,6,7764,102,203,Musical Equipment,301,11/3/2025,Building Fund,Individual,401,Janella Staner,501,601,Shelley,Janella
+2,6,13317,103,203,Food for Pantry,301,12/17/2025,General Church Support,Individual,402,Wilmar Bleibaum,502,601,Tucky,Wilmar
+3,7,22337,102,201,Construction Materials,304,11/21/2025,Food Pantry,Individual,402,Wayne Nisby,502,601,Carroll,Wayne
+1,10,23446,101,201,Food for Pantry,304,10/17/2025,Food Pantry,Individual,401,Teresa Bernat,502,601,Waylan,Teresa
+3,6,20742,103,203,Construction Materials,302,12/6/2025,General Church Support,Business,402,Georgina Kleinplac,501,601,Oralie,Georgina
+3,6,11210,101,204,Retreat Center Rental,301,12/30/2025,Youth Ministry Support,Individual,401,Anthe Lambkin,502,601,Maison,Anthe
+1,8,23925,103,201,Musical Equipment,303,12/13/2025,General Church Support,Business,403,Penny Geerdts,501,601,Aliza,Penny
+2,9,24078,101,203,Construction Materials,304,12/27/2025,General Church Support,Individual,401,Jobi Morrant,502,601,Orv,Jobi
+2,11,20343,102,204,Construction Materials,301,11/26/2025,Food Pantry,Individual,402,Sabine Lound,501,601,Conan,Sabine
+3,11,12262,101,201,Construction Materials,303,10/22/2025,General Church Support,Individual,404,Anthony Rittelmeyer,502,601,Mikol,Anthony
+1,7,4655,103,201,Retreat Center Rental,301,10/20/2025,General Church Support,Individual,404,Edwina Beche,502,601,Viv,Edwina
+2,9,16774,102,203,Food for Pantry,303,10/29/2025,Building Fund,Individual,403,Stevy Turnpenny,502,601,Mathe,Stevy
+2,10,12248,103,202,Construction Materials,302,11/23/2025,Food Pantry,Business,401,Maybelle Godehard.sf,502,601,Averil,Maybelle
+1,6,21497,103,203,Construction Materials,301,12/13/2025,Food Pantry,Business,402,Kori Bartelet,502,601,Kassandra,Kori
+1,12,24160,102,201,Musical Equipment,303,10/15/2025,Food Pantry,Individual,402,Teodoro Kinnett,502,601,Ebenezer,Teodoro
+3,11,16330,101,201,Construction Materials,304,12/15/2025,General Church Support,Business,403,Rod Nehl,501,601,Clair,Rod
+3,11,9291,102,203,Food for Pantry,301,12/15/2025,General Church Support,Individual,401,Aveline McLewd,501,601,Vasili,Aveline
+2,11,23546,101,202,Musical Equipment,303,10/12/2025,Building Fund,Business,402,Latisha Elderton,502,601,Cleveland,Latisha
+3,8,13136,101,201,Retreat Center Rental,304,11/9/2025,Food Pantry,Business,402,Catherin Dell 'Orto,502,601,Julio,Catherin
+1,10,11127,101,203,Musical Equipment,302,12/15/2025,Food Pantry,Business,404,Giraud Pearl,502,601,Torrey,Giraud
+1,6,23447,101,202,Retreat Center Rental,302,10/4/2025,General Church Support,Individual,404,Celene Golagley,502,601,Brade,Celene
+3,9,11482,101,204,Retreat Center Rental,302,11/2/2025,Youth Ministry Support,Business,402,Christian Bradnum,501,601,Brockie,Christian
+1,7,12255,101,201,Retreat Center Rental,302,12/1/2025,General Church Support,Business,404,Darell Kwietak,501,601,Burnaby,Darell
+1,11,3159,102,202,Musical Equipment,301,10/29/2025,Food Pantry,Individual,401,Orelia Wegner,502,601,Paolina,Orelia
+2,6,10609,103,202,Musical Equipment,303,12/15/2025,Food Pantry,Business,402,Ryun Darbishire,501,601,Margarita,Ryun
+1,7,18039,102,204,Musical Equipment,301,11/17/2025,General Church Support,Individual,403,Sergent Romagnosi,502,601,Dexter,Sergent
+3,11,21514,101,202,Musical Equipment,303,11/14/2025,Building Fund,Business,403,Edsel Orsman,502,601,Heidie,Edsel
+2,11,3603,102,202,Retreat Center Rental,303,10/5/2025,General Church Support,Business,404,Maddalena Blick,502,601,Ania,Maddalena
+1,6,18334,101,201,Construction Materials,301,11/24/2025,Building Fund,Business,401,Amory Boribal,501,601,Fredrika,Amory
+2,6,13280,101,204,Musical Equipment,302,12/6/2025,Youth Ministry Support,Individual,404,Dwight Bonar,501,601,Querida,Dwight
+1,8,14756,101,201,Retreat Center Rental,303,9/22/2025,Building Fund,Business,404,Robinet Dade,501,601,Olympie,Robinet
+1,12,19578,102,203,Construction Materials,301,10/27/2025,Food Pantry,Business,402,Noel Danieli,502,601,Manuel,Noel
+1,6,7986,103,203,Food for Pantry,302,11/15/2025,Youth Ministry Support,Individual,403,Dame Radage,501,601,Torey,Dame
+2,9,3342,101,202,Musical Equipment,304,12/5/2025,Youth Ministry Support,Individual,403,Michal Uppett,502,601,Wanids,Michal
+1,9,18566,103,202,Food for Pantry,301,10/10/2025,General Church Support,Business,402,Jacintha Johnys,501,601,Ardenia,Jacintha
+3,7,23544,102,204,Retreat Center Rental,304,12/17/2025,Youth Ministry Support,Individual,401,Anallise Febry,501,601,Eadith,Anallise
+1,6,19414,103,203,Food for Pantry,303,9/29/2025,Food Pantry,Individual,402,Bert Fripp,502,601,Ker,Bert
+3,6,4680,101,203,Food for Pantry,304,12/23/2025,Food Pantry,Individual,401,Fredrick Kubicka,502,601,Hermann,Fredrick
+1,11,24507,101,203,Construction Materials,303,10/29/2025,Youth Ministry Support,Business,401,Morry Mousdall,501,601,Carmen,Morry
+3,8,6029,101,203,Musical Equipment,302,9/24/2025,Food Pantry,Business,402,Rowen Tilston,502,601,Arabela,Rowen
+1,9,7850,103,203,Musical Equipment,301,10/24/2025,Building Fund,Individual,402,Gail Huxham,501,601,Keslie,Gail
+2,11,12737,101,201,Construction Materials,303,11/25/2025,Food Pantry,Individual,402,Benni Ubsdell,502,601,Tadio,Benni
+3,11,9615,102,201,Construction Materials,302,10/11/2025,General Church Support,Individual,404,Annmaria Larkkem,501,601,Erma,Annmaria
+1,7,10404,103,204,Retreat Center Rental,302,12/2/2025,Food Pantry,Business,404,Consuela McShea,502,601,Lucita,Consuela
+2,8,13086,103,204,Musical Equipment,304,11/6/2025,Food Pantry,Individual,403,Roobbie Mudge,502,601,Isa,Roobbie
+1,6,4771,101,203,Musical Equipment,301,12/22/2025,Building Fund,Individual,403,Ardyth Snodin,502,601,Alvie,Ardyth
+1,12,15860,101,204,Retreat Center Rental,301,10/26/2025,Youth Ministry Support,Business,404,Dianna Sant,502,601,Corry,Dianna
+1,6,24946,103,201,Food for Pantry,304,9/26/2025,Youth Ministry Support,Individual,401,Karrie Miskimmon,501,601,Portie,Karrie
+3,6,11972,103,201,Retreat Center Rental,304,11/8/2025,General Church Support,Business,401,Ario Sicely,501,601,Leonanie,Ario
+2,11,10762,102,203,Musical Equipment,304,12/11/2025,General Church Support,Business,402,Isidora Veevers,502,601,Emelia,Isidora
+2,8,17575,101,203,Construction Materials,304,11/20/2025,General Church Support,Business,403,Tonye Escolme,502,601,Sansone,Tonye
+2,11,12437,101,201,Food for Pantry,304,11/10/2025,Building Fund,Individual,404,Barri Spillett,502,601,Skye,Barri
+1,12,3264,103,202,Musical Equipment,304,10/20/2025,General Church Support,Individual,404,Janek Gerasch,501,601,Elwira,Janek
+2,11,24896,102,204,Food for Pantry,302,11/4/2025,Food Pantry,Individual,402,Cristen Cowgill,501,601,Carrol,Cristen
+2,9,14395,103,201,Musical Equipment,304,9/28/2025,Food Pantry,Business,402,Rochelle Cudbertson,501,601,Carlynn,Rochelle
+3,9,4691,103,202,Musical Equipment,302,12/17/2025,Youth Ministry Support,Individual,402,Julee Colisbe,502,601,Murielle,Julee
+1,7,24865,102,204,Musical Equipment,304,11/10/2025,Youth Ministry Support,Individual,402,Arnaldo Crasswell,501,601,Ardath,Arnaldo
+3,7,13263,103,201,Retreat Center Rental,302,12/18/2025,General Church Support,Individual,403,Barrie Faulconer,502,601,Hortensia,Barrie
+3,12,13682,103,202,Retreat Center Rental,301,11/1/2025,Food Pantry,Business,401,Clio Pittwood,502,601,Kaleb,Clio
+2,7,18867,101,201,Musical Equipment,302,12/24/2025,General Church Support,Business,404,Gerrie Alexandrescu,501,601,Reinhard,Gerrie
+2,7,24736,103,203,Construction Materials,303,12/12/2025,General Church Support,Business,401,Hayyim Simper,501,601,Janet,Hayyim
+3,10,16422,102,201,Retreat Center Rental,302,9/26/2025,Building Fund,Individual,402,Meaghan Fathers,502,601,Karon,Meaghan
+3,12,4376,101,204,Construction Materials,302,9/23/2025,Building Fund,Business,402,Tildy Searsby,502,601,Irving,Tildy
+2,11,24946,101,204,Retreat Center Rental,304,10/19/2025,Building Fund,Business,403,Torey Stolle,502,601,Julie,Torey
+3,7,21730,103,201,Retreat Center Rental,301,11/7/2025,General Church Support,Individual,402,Lenora Lefley,502,601,Edie,Lenora
+1,12,23771,101,201,Retreat Center Rental,303,10/1/2025,Youth Ministry Support,Individual,404,Iseabal Ginnaly,501,601,Kennan,Iseabal
+2,10,24270,103,203,Musical Equipment,303,11/7/2025,Youth Ministry Support,Individual,401,Carmine Camerati,502,601,Ive,Carmine
+1,8,4390,101,204,Food for Pantry,303,10/23/2025,General Church Support,Business,401,Clim Beekman,502,601,Kamila,Clim
+2,11,4707,102,204,Musical Equipment,304,12/30/2025,General Church Support,Business,401,Staffard Chazerand,501,601,Rhodia,Staffard
+1,8,11117,101,202,Food for Pantry,302,10/26/2025,Building Fund,Business,404,Corbet Jura,501,601,Tripp,Corbet
+2,8,9348,102,202,Retreat Center Rental,302,10/15/2025,Food Pantry,Individual,401,Theressa Holdworth,502,601,Shae,Theressa
+3,11,11752,103,204,Construction Materials,302,12/1/2025,Youth Ministry Support,Business,402,Ossie Stocky,501,601,Cecilla,Ossie
+1,12,7639,101,202,Musical Equipment,302,11/23/2025,Youth Ministry Support,Individual,404,Silvan Raise,501,601,Hugh,Silvan
+2,12,19961,101,204,Musical Equipment,301,10/10/2025,Youth Ministry Support,Business,404,Geoff Golton,502,601,Correna,Geoff
+1,12,17425,101,201,Retreat Center Rental,301,11/29/2025,Youth Ministry Support,Business,402,Pren Frondt,501,601,Lil,Pren
+3,12,23373,103,202,Construction Materials,303,12/3/2025,Youth Ministry Support,Business,404,Nelie Obey,502,601,Lorry,Nelie
+2,9,12105,101,203,Musical Equipment,304,12/27/2025,Food Pantry,Individual,403,Linnea Muttitt,501,601,Esdras,Linnea
+1,11,13188,103,202,Musical Equipment,303,11/14/2025,Building Fund,Business,401,Gerrard Hankard,501,601,Orel,Gerrard
+1,9,7809,101,201,Musical Equipment,303,11/25/2025,Youth Ministry Support,Individual,402,Jasmin Remer,501,601,Hollie,Jasmin
+3,10,18615,102,203,Food for Pantry,301,11/23/2025,General Church Support,Business,403,Griffin Rimes,501,601,Boniface,Griffin
+2,8,18327,102,204,Musical Equipment,303,9/22/2025,Food Pantry,Individual,404,Ruy Sharland,501,601,Arlyn,Ruy
+2,10,5397,103,204,Construction Materials,304,12/3/2025,Building Fund,Business,401,Benedick Gniewosz,502,601,Any,Benedick
+1,6,4752,101,202,Musical Equipment,304,10/28/2025,Building Fund,Business,403,Matthus Stuke,502,601,Andriana,Matthus
+2,9,6768,103,204,Retreat Center Rental,304,12/17/2025,Youth Ministry Support,Business,402,Courtenay Garnsworth,501,601,Phillida,Courtenay
+1,6,24101,103,201,Musical Equipment,301,10/16/2025,Building Fund,Business,403,Gayle MacBarron,502,601,Wren,Gayle
+3,10,23972,102,202,Retreat Center Rental,303,12/9/2025,Building Fund,Business,402,Josey Perrin,501,601,Murial,Josey
+2,12,23932,102,201,Musical Equipment,301,12/9/2025,Building Fund,Individual,404,Claire Stuehmeier,502,601,Leonhard,Claire
+1,6,5182,101,201,Retreat Center Rental,304,12/11/2025,Food Pantry,Business,402,Johan Dubbin,502,601,Tory,Johan
+3,6,19858,102,203,Food for Pantry,302,10/8/2025,Youth Ministry Support,Individual,403,Eirena Drinkwater,501,601,Don,Eirena
+2,11,19527,103,202,Musical Equipment,301,12/23/2025,Building Fund,Business,401,Barrie Goodnow,501,601,Duky,Barrie
+3,9,13561,103,201,Construction Materials,303,11/8/2025,Youth Ministry Support,Business,402,Barbra Ferries,502,601,Clemmy,Barbra
+3,7,17395,103,202,Musical Equipment,302,12/19/2025,Building Fund,Individual,401,Imelda Clayfield,502,601,Tedi,Imelda
+3,7,23296,102,201,Retreat Center Rental,303,10/13/2025,Building Fund,Business,404,Hi Jaulme,501,601,Lynette,Hi
+1,12,17714,103,204,Food for Pantry,301,9/22/2025,Food Pantry,Business,403,Ezra Sarle,501,601,Bernarr,Ezra
+1,7,7747,101,201,Musical Equipment,304,12/27/2025,Building Fund,Individual,404,Lira Bradnock,502,601,Max,Lira
+3,12,20199,103,204,Retreat Center Rental,303,10/30/2025,Food Pantry,Individual,402,Norine Dorling,502,601,Joli,Norine
+1,9,11941,103,203,Musical Equipment,303,12/5/2025,Building Fund,Individual,402,Dalston Kennifeck,501,601,Sly,Dalston
+1,10,11073,101,202,Construction Materials,303,11/27/2025,Youth Ministry Support,Business,404,Gaby Lannen,501,601,Ann,Gaby
+2,7,9787,102,201,Construction Materials,304,10/3/2025,Food Pantry,Individual,401,Eulalie Ratcliffe,501,601,Terence,Eulalie
+1,6,5487,103,202,Retreat Center Rental,303,10/23/2025,Youth Ministry Support,Business,404,Rodolph Dallender,502,601,Emlynn,Rodolph
+1,7,3220,103,202,Musical Equipment,303,10/26/2025,General Church Support,Business,403,Becca Rolston,501,601,Dorella,Becca
+2,7,10888,101,201,Retreat Center Rental,304,10/6/2025,Youth Ministry Support,Business,404,Darwin Calderonello,501,601,Caritta,Darwin
+2,12,17039,101,203,Retreat Center Rental,302,12/8/2025,Youth Ministry Support,Business,401,Kamilah Thibodeaux,501,601,Josi,Kamilah
+1,10,5093,101,201,Retreat Center Rental,302,12/6/2025,General Church Support,Business,402,Pieter Casillis,502,601,Benoit,Pieter
+2,7,4064,101,201,Retreat Center Rental,303,10/6/2025,Building Fund,Business,404,Ivie Bradbeer,502,601,Corney,Ivie
+2,11,11603,102,203,Musical Equipment,303,12/29/2025,Building Fund,Business,403,Benedicta Gadault,501,601,Jordan,Benedicta
+2,11,5886,103,201,Musical Equipment,303,11/27/2025,Building Fund,Business,402,Jay Stanett,501,601,Guthrie,Jay
+2,10,3033,102,202,Food for Pantry,302,10/1/2025,Building Fund,Individual,402,Lyell Tytterton,501,601,Auguste,Lyell
+2,8,10037,103,202,Food for Pantry,302,12/14/2025,Food Pantry,Business,402,Grover Scrogges,501,601,Josephina,Grover
+3,6,16693,102,201,Construction Materials,304,11/1/2025,Building Fund,Individual,403,Sidney McGorley,501,601,Basilio,Sidney
+3,6,20663,101,201,Musical Equipment,302,10/19/2025,General Church Support,Business,401,Chastity Glasby,501,601,Gayler,Chastity
+2,7,4145,103,202,Construction Materials,303,10/7/2025,Food Pantry,Business,403,Adore Cleworth,502,601,Kirbie,Adore
+2,11,22988,101,201,Food for Pantry,304,9/30/2025,Building Fund,Business,404,Vaughn Colnett,501,601,Freddie,Vaughn
+2,6,13765,101,203,Food for Pantry,302,10/30/2025,Food Pantry,Business,403,Rae Janatka,501,601,Roth,Rae
+1,6,10227,102,204,Construction Materials,301,11/1/2025,General Church Support,Business,401,Stephani Bitten,502,601,Mata,Stephani
+1,11,13026,102,201,Retreat Center Rental,304,9/23/2025,General Church Support,Business,403,Lilla Gasnoll,501,601,Marcy,Lilla
+3,8,4541,101,203,Food for Pantry,302,11/27/2025,Building Fund,Business,402,Helen McCart,501,601,Amalea,Helen
+1,8,3608,103,201,Retreat Center Rental,303,12/29/2025,Building Fund,Individual,401,Korrie Gonet,501,601,Mill,Korrie
+3,11,5020,101,203,Retreat Center Rental,303,12/4/2025,Building Fund,Individual,403,Carroll Peggrem,502,601,Gorden,Carroll
+2,6,8474,101,204,Musical Equipment,303,12/26/2025,Building Fund,Individual,404,Deirdre Matthias,502,601,Cherise,Deirdre
+2,8,13041,103,203,Food for Pantry,303,12/6/2025,Building Fund,Individual,403,Aurthur Ferriby,501,601,Wells,Aurthur
+1,7,17097,101,201,Musical Equipment,301,9/23/2025,Food Pantry,Individual,401,Colline Week,502,601,Sophronia,Colline
+1,6,15261,103,201,Construction Materials,303,11/15/2025,Building Fund,Individual,404,Kathye Souness,502,601,Minetta,Kathye
+1,11,19104,102,202,Retreat Center Rental,303,12/16/2025,General Church Support,Individual,402,Kacy Cocher,501,601,Ilka,Kacy
+3,6,23832,101,202,Construction Materials,302,10/28/2025,Youth Ministry Support,Individual,404,Virgie Sworn,502,601,Gearalt,Virgie
+1,7,24930,103,203,Musical Equipment,302,11/6/2025,General Church Support,Business,404,Terry Rounsivall,502,601,Nyssa,Terry
+1,12,21124,102,203,Musical Equipment,303,10/25/2025,Youth Ministry Support,Business,402,Zelig Jane,502,601,Dana,Zelig
+3,11,16548,102,201,Musical Equipment,304,9/25/2025,Youth Ministry Support,Business,404,Kat Piddlesden,502,601,Francene,Kat
+2,10,21126,103,203,Musical Equipment,304,12/27/2025,Food Pantry,Business,403,Peri Lalevee,502,601,Lita,Peri
+3,9,10072,101,201,Musical Equipment,301,11/27/2025,Building Fund,Individual,401,Joellyn Skilling,502,601,Garvin,Joellyn
+3,12,11856,103,201,Food for Pantry,302,10/25/2025,General Church Support,Individual,401,Zebulon Strutton,501,601,Maximilianus,Zebulon
+3,8,9594,101,203,Construction Materials,302,11/25/2025,General Church Support,Individual,401,Bobbette Jammes,501,601,Philis,Bobbette
+1,7,5636,101,202,Food for Pantry,302,9/23/2025,General Church Support,Individual,402,Bernardo Gisby,502,601,Elisabeth,Bernardo
+1,7,13532,102,201,Construction Materials,304,12/1/2025,Food Pantry,Business,402,Gay Woodford,501,601,Ludovico,Gay
+2,12,10457,102,202,Retreat Center Rental,301,12/9/2025,Youth Ministry Support,Individual,402,Horton Beazley,502,601,Emmaline,Horton
+1,12,13666,103,203,Food for Pantry,303,11/3/2025,Youth Ministry Support,Individual,403,Dennie Falck,501,601,Colene,Dennie
+3,10,11215,102,204,Construction Materials,303,10/28/2025,Food Pantry,Business,402,Bridget Gelderd,502,601,Laura,Bridget
+3,12,15656,103,201,Construction Materials,302,10/6/2025,Youth Ministry Support,Individual,403,Yevette Giblin,502,601,Sherwin,Yevette
+2,10,21600,102,202,Retreat Center Rental,302,11/26/2025,Food Pantry,Business,401,Standford Gleed,502,601,Carney,Standford
+3,10,15791,102,202,Musical Equipment,303,10/30/2025,Youth Ministry Support,Business,403,Shela Corless,502,601,Lauree,Shela
+1,12,11433,103,203,Food for Pantry,301,11/2/2025,General Church Support,Individual,401,Daren Vasnev,501,601,Norbie,Daren
+3,10,11545,103,201,Retreat Center Rental,301,9/30/2025,Youth Ministry Support,Business,402,Isabelle Upjohn,502,601,Marie-jeanne,Isabelle
+3,6,4176,102,202,Retreat Center Rental,302,12/22/2025,General Church Support,Business,401,Agnes Giorgiutti,502,601,Ferrell,Agnes
+3,10,14389,101,202,Retreat Center Rental,303,11/4/2025,Building Fund,Business,404,Malina Shelley,502,601,Amalea,Malina
+3,7,8151,101,203,Construction Materials,304,11/2/2025,Building Fund,Individual,403,Brana Eles,502,601,Fran,Brana
+3,11,11562,101,201,Musical Equipment,302,11/28/2025,Building Fund,Business,401,Jacquenetta Brugmann,501,601,Fanechka,Jacquenetta
+3,11,17723,101,202,Musical Equipment,301,12/18/2025,Youth Ministry Support,Individual,401,Mannie Sancho,501,601,Cherianne,Mannie
+1,7,23627,101,204,Musical Equipment,301,12/9/2025,General Church Support,Individual,403,Elvyn Pettisall,502,601,Jennie,Elvyn
+2,6,22006,103,204,Food for Pantry,301,10/9/2025,General Church Support,Business,402,Wiley Kittles,501,601,Boycie,Wiley
+2,6,5869,102,203,Retreat Center Rental,301,11/11/2025,Youth Ministry Support,Individual,404,Lonny Roostan,501,601,Scottie,Lonny
+1,9,17745,102,202,Construction Materials,302,10/8/2025,Youth Ministry Support,Individual,401,Rosy Somerfield,502,601,Gerty,Rosy
+2,7,24958,102,203,Musical Equipment,303,10/15/2025,Food Pantry,Business,404,Coralyn Gunthorpe,502,601,Elia,Coralyn
+1,10,20297,101,202,Musical Equipment,302,10/27/2025,General Church Support,Business,402,Ericha Steven,502,601,Xaviera,Ericha
+1,10,12198,103,203,Construction Materials,303,11/9/2025,General Church Support,Business,401,Zebedee Songist,501,601,Clementine,Zebedee
+2,9,5560,101,201,Food for Pantry,304,11/29/2025,Youth Ministry Support,Individual,403,Ellette Goldson,502,601,Rosemary,Ellette
+2,7,12861,103,204,Food for Pantry,303,10/20/2025,General Church Support,Individual,403,Clair Sharphurst,502,601,Devy,Clair
+1,11,5991,103,203,Retreat Center Rental,303,10/15/2025,Building Fund,Business,402,Felicle Stalf,502,601,Tonye,Felicle
+3,6,12998,102,204,Food for Pantry,302,11/2/2025,Food Pantry,Individual,401,Corinna Eley,502,601,Thorndike,Corinna
+3,6,7239,101,201,Retreat Center Rental,301,10/20/2025,Food Pantry,Individual,402,Fabien Aslett,502,601,Rori,Fabien
+3,9,3367,101,201,Construction Materials,302,11/9/2025,Youth Ministry Support,Individual,402,Chere Swatheridge,501,601,Maridel,Chere
+3,8,20404,101,202,Musical Equipment,303,11/28/2025,Food Pantry,Business,401,Lorene Brunsden,502,601,Janina,Lorene
+3,8,15374,101,204,Food for Pantry,301,10/5/2025,General Church Support,Business,402,Ricky Grushin,502,601,Claudie,Ricky
+1,7,14755,101,204,Musical Equipment,302,10/19/2025,Youth Ministry Support,Individual,401,Clementine Hartup,501,601,Sabra,Clementine
+1,8,19281,102,204,Musical Equipment,301,11/9/2025,Youth Ministry Support,Business,401,Annora Bissiker,501,601,Salmon,Annora
+2,6,14289,101,202,Musical Equipment,301,12/17/2025,Building Fund,Individual,401,Chet MacCafferky,501,601,Emlynne,Chet
+1,8,7856,103,204,Food for Pantry,302,10/28/2025,General Church Support,Individual,403,Dominick Bailes,501,601,Hedy,Dominick
+1,6,6939,102,201,Food for Pantry,302,12/10/2025,Building Fund,Individual,404,Griff Moorey,502,601,Pen,Griff
+1,7,5087,102,201,Musical Equipment,302,11/3/2025,General Church Support,Individual,404,Darb Mettricke,501,601,Curtis,Darb
+1,7,8274,102,201,Food for Pantry,304,12/6/2025,General Church Support,Business,402,Pail Wookey,501,601,Helyn,Pail
+2,10,17403,101,203,Retreat Center Rental,301,12/25/2025,Building Fund,Business,401,Appolonia Wetherald,501,601,Malachi,Appolonia
+1,6,3514,103,201,Musical Equipment,303,10/22/2025,Youth Ministry Support,Individual,403,Kaja Lindberg,501,601,Theodor,Kaja
+1,6,19853,103,204,Musical Equipment,303,11/8/2025,Youth Ministry Support,Individual,404,Rona Kield,502,601,Nat,Rona
+3,9,6970,103,202,Retreat Center Rental,303,10/22/2025,Food Pantry,Individual,401,Kristan Dutnell,502,601,Lauryn,Kristan
+2,11,6417,101,203,Food for Pantry,302,10/17/2025,General Church Support,Business,401,Gregory Staite,501,601,Leontine,Gregory
+2,7,6010,102,201,Construction Materials,301,10/25/2025,Youth Ministry Support,Business,401,Lori Andover,501,601,Dayle,Lori
+3,10,13581,102,203,Food for Pantry,302,12/15/2025,Building Fund,Individual,401,Florentia Perks,502,601,Reinald,Florentia
+1,9,3702,102,203,Musical Equipment,301,10/17/2025,Building Fund,Individual,403,Guillaume Strangwood,502,601,Nolana,Guillaume
+3,11,14698,102,203,Construction Materials,301,10/12/2025,Youth Ministry Support,Business,402,Phillip Nisard,501,601,Tamma,Phillip
+2,7,14789,103,201,Food for Pantry,303,10/28/2025,Food Pantry,Business,401,Kennan Sherebrooke,501,601,Germayne,Kennan
+3,8,9850,101,204,Retreat Center Rental,303,12/3/2025,Youth Ministry Support,Business,403,Deva Hann,501,601,Sheilah,Deva
+3,6,11953,103,201,Retreat Center Rental,301,11/3/2025,General Church Support,Business,404,Haleigh Bownas,502,601,Erny,Haleigh
+1,10,24419,103,202,Retreat Center Rental,304,12/14/2025,Youth Ministry Support,Business,401,Lalo Arton,502,601,Asher,Lalo
+3,12,6525,101,201,Construction Materials,304,10/21/2025,Food Pantry,Business,403,Valentine Thoumasson,501,601,Dominica,Valentine
+2,10,4332,103,202,Construction Materials,303,11/9/2025,General Church Support,Individual,403,Sonia Jilliss,502,601,Pen,Sonia
+1,8,22354,101,202,Retreat Center Rental,301,10/5/2025,Youth Ministry Support,Business,404,Payton Swalwel,501,601,Fifi,Payton
+3,6,22471,101,203,Food for Pantry,302,10/30/2025,General Church Support,Individual,403,Ailina Slavin,502,601,Gustave,Ailina
+3,6,17038,103,204,Food for Pantry,302,12/2/2025,General Church Support,Individual,404,Marcelia Paudin,501,601,Rustin,Marcelia
+1,9,18823,102,204,Construction Materials,302,12/27/2025,Food Pantry,Business,401,Rafaello Studdeard,501,601,Thea,Rafaello
+2,12,16149,101,203,Construction Materials,304,12/23/2025,Food Pantry,Business,402,Lynelle Blaiklock,502,601,Sorcha,Lynelle
+3,11,12713,102,202,Musical Equipment,301,10/18/2025,General Church Support,Individual,401,Boony Bevis,501,601,Alverta,Boony
+3,12,19297,103,204,Retreat Center Rental,302,10/18/2025,General Church Support,Individual,404,Giffy Ismail,501,601,Philbert,Giffy
+3,9,20304,103,203,Retreat Center Rental,303,11/13/2025,Building Fund,Business,404,Ivy Thibodeaux,501,601,Immanuel,Ivy
+2,10,13837,102,203,Musical Equipment,304,11/17/2025,General Church Support,Business,403,Mendy Paute,502,601,Dominique,Mendy
+3,10,8329,103,201,Food for Pantry,303,11/1/2025,General Church Support,Individual,404,Salim Bortolini,502,601,Barbe,Salim
+2,10,6839,101,201,Construction Materials,304,10/25/2025,General Church Support,Business,404,Meggi Andrzejak,502,601,Walden,Meggi
+3,12,6876,101,201,Food for Pantry,304,10/30/2025,Food Pantry,Individual,404,Lenka Markwell,501,601,Raphaela,Lenka
+3,11,23750,103,201,Construction Materials,304,11/18/2025,Food Pantry,Business,401,Marcelle Pariss,501,601,Raddie,Marcelle
+1,11,5360,102,201,Food for Pantry,303,12/26/2025,General Church Support,Individual,403,Katya Hatliffe,501,601,Callean,Katya
+3,9,7912,101,203,Musical Equipment,301,10/5/2025,Youth Ministry Support,Individual,403,Gonzalo Hrynczyk,501,601,Chelsey,Gonzalo
+3,7,20925,101,201,Food for Pantry,301,12/8/2025,Food Pantry,Individual,403,Golda McCourt,501,601,Christen,Golda
+3,8,8192,102,201,Construction Materials,301,12/22/2025,General Church Support,Individual,404,Briggs Teesdale,502,601,Albertina,Briggs
+1,7,14006,101,202,Construction Materials,304,9/24/2025,General Church Support,Individual,402,Hazlett Le Fleming,501,601,Wilie,Hazlett
+1,12,14941,102,203,Food for Pantry,301,12/2/2025,Food Pantry,Business,402,Jodi Browell,501,601,Josefa,Jodi
+1,10,24717,102,203,Retreat Center Rental,302,12/13/2025,Youth Ministry Support,Business,403,Raye Simonassi,501,601,Genevieve,Raye
+1,6,23290,101,202,Construction Materials,302,10/5/2025,General Church Support,Individual,401,Maurizio Kimmitt,501,601,Arly,Maurizio
+1,10,21672,102,203,Musical Equipment,304,11/21/2025,General Church Support,Individual,403,Martica Fawthrop,502,601,Garwood,Martica
+2,12,5790,102,201,Retreat Center Rental,302,11/19/2025,General Church Support,Individual,404,Chickie Bytheway,502,601,Orelee,Chickie
+2,7,24211,102,204,Construction Materials,302,12/16/2025,Food Pantry,Individual,401,Urbain O'Dowd,502,601,Ivette,Urbain
+1,6,15388,103,201,Food for Pantry,304,12/29/2025,General Church Support,Individual,401,Jorge Taplow,501,601,Kippy,Jorge
+1,11,20787,101,202,Construction Materials,303,11/21/2025,General Church Support,Business,403,Jany Gridley,502,601,Karney,Jany
+2,12,5129,101,204,Musical Equipment,301,12/19/2025,Food Pantry,Individual,402,Rand Aickin,502,601,Dean,Rand
+1,11,24027,102,201,Construction Materials,301,12/24/2025,Youth Ministry Support,Individual,403,Celia Prator,502,601,Deidre,Celia
+3,6,6439,101,204,Musical Equipment,302,11/16/2025,Food Pantry,Individual,403,Violante Knightley,501,601,Yoko,Violante
+1,9,10099,102,204,Retreat Center Rental,302,12/25/2025,General Church Support,Business,404,Dorolisa Cluckie,501,601,Vi,Dorolisa
+3,11,16800,103,202,Retreat Center Rental,303,11/2/2025,Building Fund,Business,404,Anallise Vitte,501,601,Carin,Anallise
+3,11,18728,103,204,Retreat Center Rental,304,12/27/2025,Building Fund,Business,404,Marlowe Graalmans,502,601,Franz,Marlowe
+3,11,6826,101,202,Musical Equipment,303,10/14/2025,Food Pantry,Individual,403,Emmalee Jeffrey,501,601,Eveleen,Emmalee
+1,12,22183,101,202,Construction Materials,302,12/20/2025,Youth Ministry Support,Individual,402,Montague Bodycote,501,601,Clarice,Montague
+2,6,9380,103,202,Food for Pantry,301,12/23/2025,Youth Ministry Support,Individual,402,Chloris Yuryaev,501,601,Turner,Chloris
+2,7,13120,102,202,Musical Equipment,304,11/18/2025,General Church Support,Business,404,Renaldo Truran,502,601,Aundrea,Renaldo
+1,8,8125,101,201,Construction Materials,301,12/30/2025,Food Pantry,Business,401,Benetta Elnough,501,601,Ruddy,Benetta
+1,9,4645,103,203,Food for Pantry,304,11/28/2025,Building Fund,Individual,401,Isak Cosgreave,501,601,Dacia,Isak
+1,12,15936,103,204,Food for Pantry,304,10/27/2025,Youth Ministry Support,Individual,403,Sophey Bifield,501,601,Wang,Sophey
+3,6,23145,103,201,Retreat Center Rental,301,12/27/2025,Building Fund,Individual,402,Alyssa Thewless,501,601,Cullie,Alyssa
+2,12,4782,101,203,Construction Materials,303,12/22/2025,Youth Ministry Support,Individual,402,Neely Ambler,501,601,Aurora,Neely
+1,8,16228,101,201,Musical Equipment,303,10/31/2025,General Church Support,Business,401,Floria Shoard,501,601,Kerwinn,Floria
+1,10,22759,102,201,Retreat Center Rental,303,9/25/2025,General Church Support,Individual,404,Bordie De Witt,502,601,Lincoln,Bordie
+2,10,20180,103,201,Retreat Center Rental,303,11/29/2025,General Church Support,Individual,402,Shaine Grzegorzewicz,501,601,Donavon,Shaine
+1,8,5833,103,201,Construction Materials,304,9/28/2025,Youth Ministry Support,Individual,402,Kirby Gonzalez,502,601,Reagan,Kirby
+2,9,3324,101,203,Musical Equipment,304,12/30/2025,General Church Support,Individual,404,Dominique Stambridge,501,601,Yasmeen,Dominique
+2,10,10482,102,201,Food for Pantry,304,12/25/2025,Youth Ministry Support,Business,401,Dalenna Gerrit,502,601,Alexis,Dalenna
+2,6,12153,102,204,Musical Equipment,302,11/2/2025,Youth Ministry Support,Individual,401,Clarence Bradwell,501,601,Augustus,Clarence
+1,9,4054,102,202,Musical Equipment,301,10/8/2025,General Church Support,Individual,402,Nicolai Ollington,502,601,Billy,Nicolai
+2,11,11334,102,203,Food for Pantry,301,11/4/2025,General Church Support,Business,404,Shirlee Brunnstein,502,601,Shurwood,Shirlee
+2,12,3642,103,203,Retreat Center Rental,304,12/28/2025,Building Fund,Business,403,Linn Ritchard,502,601,Cristionna,Linn
+2,10,24125,102,204,Musical Equipment,303,12/8/2025,Building Fund,Business,402,Morena Santori,502,601,Shawn,Morena
+1,7,11514,102,204,Food for Pantry,304,11/2/2025,General Church Support,Individual,402,Bridie Norville,502,601,Lorna,Bridie
+2,8,22853,103,201,Retreat Center Rental,302,10/18/2025,Youth Ministry Support,Business,403,Christan Dowtry,501,601,Thaddeus,Christan
+1,10,6380,102,203,Food for Pantry,304,10/5/2025,Youth Ministry Support,Business,403,Tobit Sapshed,502,601,Laure,Tobit
+1,7,23410,102,204,Musical Equipment,303,12/12/2025,General Church Support,Individual,402,Harli Endersby,501,601,Marlow,Harli
+1,6,23212,101,201,Food for Pantry,303,11/6/2025,Building Fund,Business,401,Jessa Tricker,501,601,Paddie,Jessa
+2,11,21230,103,201,Musical Equipment,304,10/28/2025,Building Fund,Individual,401,Lucio Mercik,501,601,Rosalie,Lucio
+2,10,7389,102,202,Retreat Center Rental,302,12/12/2025,Youth Ministry Support,Individual,402,Arlan Cahani,502,601,Libbey,Arlan
+2,11,20816,101,201,Retreat Center Rental,302,10/12/2025,Building Fund,Business,401,Eric Fettis,501,601,Beatrisa,Eric
+3,10,9253,102,204,Construction Materials,301,9/29/2025,Food Pantry,Individual,401,Flor Paget,501,601,Burg,Flor
+3,10,17903,103,203,Retreat Center Rental,303,12/22/2025,Food Pantry,Individual,402,Deana Zanneli,502,601,Johnnie,Deana
+1,12,5617,101,202,Food for Pantry,302,12/25/2025,Building Fund,Business,403,Andrus Bold,501,601,Erhart,Andrus
+1,10,18028,101,203,Retreat Center Rental,303,11/29/2025,Youth Ministry Support,Individual,403,Harlin D'Almeida,502,601,Vitia,Harlin
+1,8,17623,101,201,Construction Materials,302,12/1/2025,Building Fund,Individual,403,Karel Musso,502,601,Shem,Karel
+3,10,20024,101,203,Musical Equipment,304,9/26/2025,Food Pantry,Business,403,Jillayne Stranaghan,501,601,Camille,Jillayne
+1,10,5121,103,203,Retreat Center Rental,304,12/28/2025,Food Pantry,Business,402,Zebedee Comins,502,601,Fredia,Zebedee
+1,11,20179,103,204,Food for Pantry,301,12/15/2025,Building Fund,Individual,402,Johannah Ovise,502,601,Rozalin,Johannah
+1,12,22597,102,201,Retreat Center Rental,301,11/2/2025,Building Fund,Business,402,Carce McHan,501,601,Terry,Carce
+1,7,23632,102,204,Food for Pantry,304,11/6/2025,Food Pantry,Business,402,Adriana Drever,501,601,Pepito,Adriana
+2,6,9106,102,204,Food for Pantry,304,10/1/2025,General Church Support,Business,403,Lorens Greenroa,501,601,Tyne,Lorens
+1,10,24196,101,201,Musical Equipment,303,10/18/2025,Youth Ministry Support,Business,404,Eolande Stoney,502,601,Raleigh,Eolande
+2,8,7165,103,204,Food for Pantry,302,12/29/2025,General Church Support,Business,402,Jacky Membry,501,601,Noby,Jacky
+1,8,15289,102,204,Food for Pantry,301,12/16/2025,Food Pantry,Individual,404,Byron Tute,502,601,Baillie,Byron
+1,11,12966,102,203,Retreat Center Rental,303,10/30/2025,General Church Support,Individual,401,Alysa Ferrillo,502,601,Natassia,Alysa
+3,12,16632,101,203,Retreat Center Rental,303,11/25/2025,Youth Ministry Support,Business,402,Michail Bucham,502,601,Fabian,Michail
+3,12,10001,102,201,Construction Materials,303,10/10/2025,Food Pantry,Business,402,Brittaney Yakubovics,502,601,Brittne,Brittaney
+2,9,15124,101,202,Construction Materials,303,11/3/2025,Youth Ministry Support,Individual,403,Stanislaus Egle of Germany,502,601,Ferrell,Stanislaus
+2,8,15239,103,204,Retreat Center Rental,301,10/4/2025,General Church Support,Business,404,Chucho Staves,501,601,Lonnard,Chucho
+3,6,16438,101,202,Musical Equipment,301,11/5/2025,General Church Support,Business,402,Mohandis Pohls,501,601,Romy,Mohandis
+3,10,4333,101,202,Musical Equipment,303,11/23/2025,Building Fund,Individual,401,Adolph Dei,501,601,Yoshiko,Adolph
+2,12,22966,103,202,Musical Equipment,302,12/29/2025,Food Pantry,Individual,403,Arie McSkeagan,501,601,Shanon,Arie
+2,10,24778,103,203,Musical Equipment,304,10/25/2025,General Church Support,Business,402,Caddric Smallwood,501,601,Madge,Caddric
+2,7,19940,102,202,Food for Pantry,302,10/17/2025,Food Pantry,Business,404,Brandais Shoosmith,501,601,Lanny,Brandais
+1,8,14316,101,201,Food for Pantry,302,11/14/2025,Food Pantry,Business,404,Wilek Ratnage,502,601,Felix,Wilek
+2,7,14653,103,204,Food for Pantry,302,9/22/2025,Building Fund,Business,404,Opaline Chamberlin,501,601,Annie,Opaline
+2,12,22946,102,204,Musical Equipment,303,12/26/2025,Building Fund,Business,403,Heath Unsworth,501,601,Fidela,Heath
+1,10,8300,101,203,Musical Equipment,301,10/3/2025,General Church Support,Business,404,Kristina Brickhill,502,601,Dniren,Kristina
+2,6,9344,102,202,Food for Pantry,304,11/27/2025,Food Pantry,Business,402,Hastings Benezeit,501,601,Micheil,Hastings
+3,9,5485,101,201,Musical Equipment,304,11/29/2025,Youth Ministry Support,Individual,404,Jameson Flowitt,502,601,Norris,Jameson
+1,10,3036,103,201,Food for Pantry,302,9/23/2025,Building Fund,Individual,403,Trude Blankhorn,502,601,Natty,Trude
+2,9,10534,103,203,Construction Materials,302,12/17/2025,Youth Ministry Support,Individual,402,Shelley Macak,501,601,Inesita,Shelley
+2,12,7037,101,202,Retreat Center Rental,303,10/26/2025,Building Fund,Business,404,Blaine Chrispin,502,601,Daisy,Blaine
+3,9,17312,101,204,Construction Materials,301,11/13/2025,Food Pantry,Business,403,Marion Vasyukhichev,502,601,Bryce,Marion
+2,10,5395,101,201,Food for Pantry,302,11/25/2025,Building Fund,Business,401,Dulce Chedgey,502,601,Merle,Dulce
+3,11,22500,102,201,Construction Materials,303,10/14/2025,Youth Ministry Support,Individual,403,Merell Presidey,502,601,Kordula,Merell
+2,12,17216,102,203,Retreat Center Rental,302,11/22/2025,General Church Support,Individual,402,Sigmund Wreford,502,601,Sophi,Sigmund
+1,7,12555,103,202,Musical Equipment,304,10/6/2025,Building Fund,Business,401,Dion Mussett,501,601,Ivett,Dion
+2,10,22293,102,204,Construction Materials,304,10/31/2025,Youth Ministry Support,Individual,402,Brinna Camin,501,601,Carolyn,Brinna
+3,7,24701,101,201,Construction Materials,301,12/17/2025,Youth Ministry Support,Business,401,Jule Brompton,502,601,Jaimie,Jule
+2,12,3747,102,201,Food for Pantry,301,12/17/2025,General Church Support,Individual,403,Rawley Cogin,502,601,Bobinette,Rawley
+2,10,12393,103,203,Food for Pantry,304,12/4/2025,General Church Support,Individual,404,Tracy Tome,501,601,Putnam,Tracy
+1,8,4893,102,202,Construction Materials,303,11/3/2025,Food Pantry,Business,402,Lucina Ciccerale,502,601,Jeddy,Lucina
+3,6,24195,102,201,Food for Pantry,303,12/27/2025,Food Pantry,Business,401,Jill Cheesley,501,601,Emmy,Jill
+2,9,9012,103,202,Construction Materials,303,12/29/2025,Building Fund,Business,401,Aeriela Collingwood,502,601,Andreas,Aeriela
+3,9,17398,102,202,Retreat Center Rental,303,11/25/2025,General Church Support,Individual,401,Karlis Corkett,501,601,Warde,Karlis
+3,9,18790,101,202,Construction Materials,303,10/30/2025,Food Pantry,Individual,403,Blinny Mayne,501,601,Josefa,Blinny
+2,8,3510,101,201,Food for Pantry,302,12/29/2025,General Church Support,Individual,404,Charis Cowey,501,601,Broddy,Charis
+3,6,12577,102,203,Musical Equipment,301,9/25/2025,Food Pantry,Business,403,Sallee Heffron,501,601,Luigi,Sallee
+3,10,11218,103,202,Musical Equipment,302,11/30/2025,Youth Ministry Support,Individual,403,Weider Cronkshaw,502,601,Irma,Weider
+3,9,19000,103,201,Retreat Center Rental,301,11/19/2025,Youth Ministry Support,Business,404,Carson Mathwin,502,601,Jillie,Carson
+2,6,10959,103,204,Construction Materials,301,11/20/2025,Food Pantry,Individual,401,Reese Corain,501,601,Massimo,Reese
+2,9,4350,102,202,Retreat Center Rental,301,12/4/2025,General Church Support,Business,401,Rourke Haycraft,502,601,Rabi,Rourke
+3,7,3420,102,203,Construction Materials,302,11/17/2025,Building Fund,Individual,403,Paulo Woollons,501,601,Darbee,Paulo
+2,8,19470,103,201,Food for Pantry,302,10/12/2025,Building Fund,Business,404,Yves Colwill,501,601,Flossi,Yves
+3,12,20747,102,203,Food for Pantry,304,10/19/2025,Food Pantry,Business,401,Kayne Haffner,501,601,Marlene,Kayne
+3,10,6402,102,203,Food for Pantry,304,12/2/2025,Building Fund,Individual,404,Claus Gummer,501,601,Freedman,Claus
+3,6,4791,103,201,Construction Materials,301,12/22/2025,Building Fund,Business,401,Elna Gouldeby,502,601,Gizela,Elna
+1,8,3046,101,202,Retreat Center Rental,304,12/8/2025,General Church Support,Individual,402,Hans Kirley,501,601,Jule,Hans
+2,8,24628,102,201,Food for Pantry,302,10/14/2025,General Church Support,Individual,403,Neddie Luberti,501,601,Luciano,Neddie
+1,11,22943,101,202,Construction Materials,302,12/28/2025,Youth Ministry Support,Individual,402,Marven Beavan,502,601,Kelsey,Marven
+1,6,8292,102,201,Food for Pantry,302,10/13/2025,Food Pantry,Individual,402,Druci Bouttell,501,601,Storm,Druci
+2,12,4418,101,201,Musical Equipment,304,11/17/2025,General Church Support,Business,404,Lindie Knappen,502,601,Emilie,Lindie
+3,10,21970,101,203,Musical Equipment,302,11/17/2025,General Church Support,Business,404,Selby Giotto,502,601,Rooney,Selby
+3,8,13902,102,203,Food for Pantry,301,12/16/2025,General Church Support,Business,404,Crystie Sutterfield,501,601,Geraldine,Crystie
+1,12,9928,101,201,Musical Equipment,303,10/11/2025,Youth Ministry Support,Individual,402,Christabella Carr,502,601,Jerrold,Christabella
+1,6,17477,103,201,Food for Pantry,302,12/11/2025,Youth Ministry Support,Business,404,Anett McColgan,502,601,Juliette,Anett
+2,6,21649,102,201,Construction Materials,304,11/10/2025,Youth Ministry Support,Business,403,Jessalyn Mangin,502,601,Carlye,Jessalyn
+1,8,6625,102,203,Retreat Center Rental,301,12/3/2025,Youth Ministry Support,Business,401,Arne Fallowfield,502,601,Malinde,Arne
+2,10,9349,102,204,Food for Pantry,301,12/27/2025,Youth Ministry Support,Business,401,Hugibert Thunder,501,601,Fanni,Hugibert
+2,8,22744,102,204,Musical Equipment,303,12/14/2025,Food Pantry,Individual,401,Sara Rillett,502,601,Konstantin,Sara
+2,8,9306,101,202,Construction Materials,304,11/5/2025,Food Pantry,Business,401,Kelsey Marking,501,601,Vilhelmina,Kelsey
+1,11,7553,101,201,Construction Materials,301,12/4/2025,Food Pantry,Business,401,Janean Bazley,502,601,Monti,Janean
+2,6,21562,102,204,Retreat Center Rental,302,11/10/2025,Building Fund,Individual,401,Berkly Checchetelli,501,601,Blake,Berkly
+2,11,5939,102,204,Musical Equipment,303,9/26/2025,Food Pantry,Individual,402,Urson Gowling,501,601,Sarine,Urson
+1,8,8084,102,204,Retreat Center Rental,301,11/15/2025,Food Pantry,Individual,403,Lela Brett,502,601,Quinn,Lela
+3,6,10059,101,203,Retreat Center Rental,303,11/3/2025,Building Fund,Individual,401,Cthrine Teek,502,601,Pauly,Cthrine
+3,9,5792,102,202,Retreat Center Rental,304,11/8/2025,Youth Ministry Support,Individual,404,Jade McCreery,502,601,Bette,Jade
+1,11,10016,102,202,Musical Equipment,303,10/21/2025,Building Fund,Business,401,Xavier Aslet,502,601,Rafa,Xavier
+2,9,18051,101,202,Retreat Center Rental,302,11/2/2025,Youth Ministry Support,Individual,401,Cooper Azema,501,601,Ephrayim,Cooper
+1,7,24674,102,202,Food for Pantry,301,12/21/2025,General Church Support,Individual,402,Barde Slocom,502,601,Cosette,Barde
+2,8,11193,101,201,Food for Pantry,303,10/9/2025,Food Pantry,Business,403,Jeannine Klainer,501,601,Eleen,Jeannine
+3,7,7433,101,201,Musical Equipment,301,11/22/2025,Youth Ministry Support,Business,401,Nicolai Damiral,502,601,Cinda,Nicolai
+1,9,21930,102,203,Musical Equipment,303,10/4/2025,Food Pantry,Business,401,Bunny Alekseev,502,601,Maddy,Bunny
+2,12,17628,103,203,Retreat Center Rental,303,9/24/2025,Food Pantry,Individual,401,Zorine Burgoyne,502,601,Magdalene,Zorine
+1,11,13777,102,204,Construction Materials,301,12/25/2025,General Church Support,Individual,402,Ginelle Snasel,501,601,Kipp,Ginelle
+3,6,7468,102,204,Retreat Center Rental,302,12/22/2025,Building Fund,Business,401,Corliss Rubie,501,601,Angelita,Corliss
+3,12,9351,102,203,Retreat Center Rental,304,12/29/2025,Youth Ministry Support,Business,402,Michale Rooper,501,601,Deidre,Michale
+1,10,12315,101,203,Construction Materials,302,11/27/2025,Youth Ministry Support,Individual,401,Mela Cranshaw,501,601,Randie,Mela
+3,6,24901,101,202,Musical Equipment,302,11/18/2025,Building Fund,Business,403,Marena Patton,502,601,Breena,Marena
+1,6,12449,103,201,Retreat Center Rental,301,9/25/2025,Building Fund,Individual,401,Beitris Gyrgorcewicx,502,601,Bryna,Beitris
+2,10,6980,101,201,Construction Materials,302,12/16/2025,General Church Support,Individual,401,Pierre Riepl,502,601,Fiona,Pierre
+1,8,10285,102,201,Retreat Center Rental,302,11/24/2025,Youth Ministry Support,Business,401,Levi Tukesby,502,601,Cash,Levi
+2,8,7735,101,203,Food for Pantry,304,11/11/2025,Food Pantry,Business,403,Lorenzo Bott,502,601,Maiga,Lorenzo
+1,9,21950,102,202,Construction Materials,304,10/8/2025,Youth Ministry Support,Business,403,Selby Asling,502,601,Etan,Selby
+2,7,11608,101,203,Retreat Center Rental,302,12/22/2025,Youth Ministry Support,Business,403,Derward Chicotti,501,601,Dimitri,Derward
+2,10,17920,102,204,Retreat Center Rental,302,10/15/2025,Building Fund,Individual,402,Antoni Cargon,501,601,Charmane,Antoni
+1,7,8498,102,201,Musical Equipment,301,12/10/2025,Food Pantry,Individual,401,Rorie Altree,501,601,May,Rorie
+3,9,10695,103,203,Construction Materials,302,9/22/2025,Building Fund,Business,402,Johannah Pohl,502,601,Netti,Johannah
+1,10,24325,103,203,Food for Pantry,304,12/7/2025,Youth Ministry Support,Business,403,Trip Ling,501,601,Marie-jeanne,Trip
+2,7,11886,102,202,Musical Equipment,301,9/22/2025,General Church Support,Business,404,Marilyn Fowell,501,601,Edgard,Marilyn
+1,12,15305,102,203,Retreat Center Rental,301,12/1/2025,Food Pantry,Individual,401,Lonnard Tomei,501,601,Eddie,Lonnard
+3,7,13719,103,203,Food for Pantry,301,11/2/2025,Food Pantry,Individual,403,Lowell Grcic,502,601,Pepillo,Lowell
+3,8,18640,102,204,Food for Pantry,304,11/23/2025,Youth Ministry Support,Individual,403,Alikee Pochet,501,601,Konstantine,Alikee
+1,8,24243,101,201,Retreat Center Rental,304,12/2/2025,Food Pantry,Business,402,Gare Joron,502,601,Livia,Gare
+3,10,21095,102,201,Musical Equipment,301,12/17/2025,General Church Support,Individual,402,Radcliffe Nern,502,601,Arluene,Radcliffe
+2,11,23336,101,204,Musical Equipment,303,12/25/2025,Building Fund,Business,403,Kalinda Chiswell,502,601,Rozelle,Kalinda
+1,6,13648,102,204,Musical Equipment,302,10/24/2025,Youth Ministry Support,Business,401,Herby Godilington,501,601,Hogan,Herby
+2,11,19816,102,201,Musical Equipment,304,10/30/2025,Food Pantry,Business,402,Fania Dumbare,502,601,Andre,Fania
+3,11,20516,102,203,Food for Pantry,302,11/29/2025,Youth Ministry Support,Business,401,Jesse Trivett,502,601,Leeann,Jesse
+2,9,11372,101,204,Construction Materials,302,11/7/2025,General Church Support,Business,404,Klement Whotton,501,601,Derwin,Klement
+3,11,10403,101,203,Construction Materials,302,12/7/2025,Youth Ministry Support,Individual,401,Carmita Dixcey,501,601,Dita,Carmita
+2,6,21680,101,202,Retreat Center Rental,304,12/10/2025,Youth Ministry Support,Business,401,Daffy Ransom,502,601,Lavinia,Daffy
+2,7,18295,102,204,Musical Equipment,302,9/28/2025,Food Pantry,Business,403,Fonzie Cookley,502,601,Marijo,Fonzie
+2,11,8874,101,201,Construction Materials,302,10/28/2025,Food Pantry,Business,402,Catrina Cisar,501,601,Emilio,Catrina
+1,8,22552,101,204,Musical Equipment,302,10/3/2025,General Church Support,Business,403,Hedwig Solman,501,601,Sibilla,Hedwig
+1,7,17927,103,204,Construction Materials,304,12/10/2025,Building Fund,Business,403,Blanch McFall,501,601,Alicea,Blanch
+1,12,8906,101,201,Retreat Center Rental,304,10/15/2025,Food Pantry,Individual,403,Marabel Denington,502,601,Carly,Marabel
+2,11,11834,103,203,Food for Pantry,303,11/9/2025,Food Pantry,Business,404,Ezechiel Malenoir,501,601,Nessi,Ezechiel
+2,6,22578,102,202,Musical Equipment,303,12/12/2025,Building Fund,Business,403,Gayler Giannasi,502,601,Chrissy,Gayler
+2,10,15590,102,203,Retreat Center Rental,302,11/21/2025,Building Fund,Individual,404,Barbara-anne Measom,502,601,Hillel,Barbara-anne
+2,10,7531,101,201,Food for Pantry,303,11/5/2025,Building Fund,Individual,402,Thaddeus Grzegorecki,502,601,Ines,Thaddeus
+2,12,8100,102,202,Food for Pantry,303,9/26/2025,Youth Ministry Support,Business,403,Marietta Hadny,501,601,Kayle,Marietta
+3,10,15755,102,203,Musical Equipment,301,10/31/2025,Youth Ministry Support,Individual,403,Vachel Broomer,501,601,Linda,Vachel
+2,11,20094,102,204,Retreat Center Rental,303,11/21/2025,Youth Ministry Support,Business,401,Craggy O'Shiel,501,601,Hamish,Craggy
+2,8,17962,101,204,Musical Equipment,301,10/15/2025,Youth Ministry Support,Business,402,Daile Aleswell,502,601,Abey,Daile
+2,7,17801,103,202,Retreat Center Rental,303,12/25/2025,Building Fund,Business,403,Darcey Grimditch,501,601,Dasi,Darcey
+1,7,3391,101,202,Food for Pantry,303,11/3/2025,Youth Ministry Support,Business,403,Albie Pudsey,502,601,Tallia,Albie
+1,8,11039,103,201,Construction Materials,304,9/26/2025,Youth Ministry Support,Individual,403,Free Hedon,501,601,Jenelle,Free
+1,7,4539,103,203,Construction Materials,303,12/14/2025,Food Pantry,Business,403,Berenice Bloschke,501,601,Harman,Berenice
+1,12,6994,103,204,Construction Materials,301,12/23/2025,Building Fund,Individual,401,Izak Cassin,501,601,Ilise,Izak
+1,7,7761,102,203,Construction Materials,301,11/11/2025,Food Pantry,Business,404,Artemis Landor,502,601,Darcey,Artemis
+3,8,10861,102,203,Retreat Center Rental,302,11/27/2025,Building Fund,Individual,401,Lalo Reaman,501,601,Geri,Lalo
+2,11,9364,101,201,Food for Pantry,304,11/21/2025,Food Pantry,Business,402,Robb Furby,502,601,Averell,Robb
+2,9,16081,101,203,Musical Equipment,303,12/5/2025,Youth Ministry Support,Business,401,Fredek Crayke,502,601,Hephzibah,Fredek
+1,12,19180,101,203,Retreat Center Rental,303,11/27/2025,Youth Ministry Support,Individual,404,Lina Ducroe,501,601,Kristo,Lina
+2,6,8803,103,202,Construction Materials,303,10/29/2025,Food Pantry,Individual,404,Mikel Vanyashkin,501,601,Megan,Mikel
+2,7,14059,101,204,Construction Materials,301,10/14/2025,Youth Ministry Support,Business,401,Mirabelle Leversuch,501,601,Adrea,Mirabelle
+1,9,4987,103,202,Construction Materials,302,10/27/2025,Building Fund,Business,403,Gilberta Nise,502,601,Ailee,Gilberta
+3,9,15736,101,203,Musical Equipment,304,9/30/2025,General Church Support,Business,401,Eb Dudman,502,601,Beryl,Eb
+3,11,15655,103,201,Food for Pantry,304,10/10/2025,Food Pantry,Business,403,Avery Reeme,502,601,Winnah,Avery
+1,7,4306,102,203,Food for Pantry,304,12/15/2025,Youth Ministry Support,Individual,402,Hamlin Spelman,502,601,Samara,Hamlin
+2,6,24846,101,203,Retreat Center Rental,302,10/18/2025,Building Fund,Individual,401,Tammie Cufflin,501,601,Sianna,Tammie
+1,9,12062,102,201,Food for Pantry,302,10/17/2025,Building Fund,Business,402,Sasha Domotor,502,601,Omar,Sasha
+2,12,5580,103,201,Food for Pantry,301,10/1/2025,Youth Ministry Support,Individual,403,Cirilo Bassilashvili,501,601,Davita,Cirilo
+1,6,3414,102,203,Food for Pantry,302,12/19/2025,General Church Support,Individual,403,Nata Churching,501,601,Dorelia,Nata
+2,6,4981,101,201,Food for Pantry,302,11/25/2025,Food Pantry,Business,401,Daphne Dunlap,501,601,Nicola,Daphne
+3,10,20147,102,202,Retreat Center Rental,303,11/19/2025,Food Pantry,Individual,404,Alessandro Skepper,501,601,Brandy,Alessandro
+3,8,4114,103,204,Construction Materials,304,11/24/2025,Food Pantry,Business,401,Steffen Moyse,501,601,Hesther,Steffen
+2,11,20755,102,202,Food for Pantry,304,10/16/2025,Youth Ministry Support,Individual,402,Salvatore O'Day,502,601,Darren,Salvatore
+3,9,13670,101,202,Musical Equipment,303,9/26/2025,Building Fund,Individual,404,Hester Sapir,501,601,Brigit,Hester
+1,12,13117,103,203,Food for Pantry,303,12/22/2025,General Church Support,Individual,402,Trisha Isakovitch,501,601,Misti,Trisha
+2,9,17065,102,201,Retreat Center Rental,303,10/17/2025,Building Fund,Individual,403,Abbie Gilhooley,501,601,Dotti,Abbie
+1,12,19328,102,204,Construction Materials,301,12/4/2025,Youth Ministry Support,Individual,403,Nathaniel Warwick,501,601,Janine,Nathaniel
+2,10,18927,102,202,Musical Equipment,302,12/2/2025,Building Fund,Business,402,Cassaundra Attwill,502,601,Daryl,Cassaundra
+1,10,15895,103,202,Construction Materials,302,12/15/2025,Food Pantry,Business,403,Yancy Bowles,502,601,Anabella,Yancy
+2,6,12815,101,201,Retreat Center Rental,304,10/28/2025,Youth Ministry Support,Individual,404,Adele Vondruska,501,601,Mahmoud,Adele
+2,6,8818,102,201,Retreat Center Rental,303,11/3/2025,Youth Ministry Support,Individual,404,Leola Gook,501,601,Marten,Leola
+3,6,23878,101,204,Musical Equipment,304,10/1/2025,Youth Ministry Support,Business,402,Evanne Rulf,501,601,Enriqueta,Evanne
+2,10,3595,102,204,Retreat Center Rental,304,10/1/2025,Food Pantry,Business,403,Cristine Funnell,502,601,Ricardo,Cristine
+2,10,15792,102,204,Musical Equipment,301,10/9/2025,Youth Ministry Support,Business,401,Callean Wooding,502,601,Abramo,Callean
+1,12,19237,102,204,Musical Equipment,302,11/8/2025,Building Fund,Individual,403,Grata Bransden,501,601,Shirl,Grata
+2,10,19337,103,202,Food for Pantry,301,10/31/2025,General Church Support,Individual,401,Helaine Fonquernie,502,601,Hamilton,Helaine
+3,11,5757,102,201,Musical Equipment,303,12/7/2025,Building Fund,Business,403,Cthrine Masden,502,601,Goldi,Cthrine
+1,9,6532,102,201,Food for Pantry,303,11/29/2025,Youth Ministry Support,Business,402,Kippy Funnell,501,601,Sharity,Kippy
+3,12,9349,101,202,Construction Materials,303,12/9/2025,General Church Support,Business,404,Emanuel Boocock,501,601,Roxine,Emanuel
+1,10,16245,103,201,Food for Pantry,301,11/3/2025,General Church Support,Individual,404,Jasun Kollaschek,502,601,Tamarah,Jasun
+1,10,15226,102,204,Retreat Center Rental,302,12/11/2025,General Church Support,Individual,401,Camille Purdey,502,601,Purcell,Camille
+3,10,23624,102,203,Construction Materials,304,12/17/2025,Food Pantry,Individual,403,Tiphany Gornal,501,601,Allie,Tiphany
+1,8,6176,102,201,Retreat Center Rental,304,12/2/2025,Building Fund,Business,404,Doreen Massei,501,601,Alard,Doreen
+1,6,10437,102,204,Musical Equipment,302,11/30/2025,Food Pantry,Individual,403,Sharona Vonasek,502,601,Man,Sharona
+3,9,22559,101,201,Food for Pantry,304,11/16/2025,Youth Ministry Support,Individual,402,Adeline Tootin,501,601,Rosamund,Adeline
+2,9,24211,102,201,Food for Pantry,301,12/10/2025,Food Pantry,Individual,404,Mort Gaymar,501,601,Charline,Mort
+1,8,9602,101,204,Musical Equipment,303,10/17/2025,Building Fund,Business,403,Zabrina Mityashin,502,601,Sharla,Zabrina
+2,9,5209,103,204,Food for Pantry,302,12/8/2025,Youth Ministry Support,Business,402,Leslie Wherton,502,601,Reuben,Leslie
+1,12,20993,103,201,Retreat Center Rental,301,12/10/2025,Building Fund,Business,401,Cody Talloe,501,601,Martina,Cody
+3,10,13567,101,204,Musical Equipment,303,12/1/2025,General Church Support,Individual,403,Barny Jest,502,601,Dew,Barny
+1,6,7176,103,201,Retreat Center Rental,301,10/28/2025,Youth Ministry Support,Individual,402,Dorella Gosling,501,601,Emilia,Dorella
+3,7,4619,101,201,Food for Pantry,304,9/22/2025,Building Fund,Business,404,Jacinta Pettendrich,502,601,Mathian,Jacinta
+3,7,5836,103,203,Construction Materials,302,11/22/2025,Building Fund,Individual,401,Geralda Addionisio,501,601,Netti,Geralda
+1,11,5516,101,202,Construction Materials,301,11/8/2025,Building Fund,Individual,404,Lula Ainscough,501,601,Sayer,Lula
+2,9,20728,102,201,Food for Pantry,302,11/17/2025,Food Pantry,Business,402,Trueman Giacobazzi,502,601,Debbi,Trueman
+1,6,10251,103,201,Retreat Center Rental,304,10/30/2025,Youth Ministry Support,Individual,403,Ellen Gilfoyle,501,601,Haven,Ellen
+2,7,12667,102,204,Construction Materials,302,10/31/2025,Youth Ministry Support,Business,402,Laurie Josephson,502,601,Max,Laurie
+2,8,22868,103,204,Food for Pantry,302,12/16/2025,Youth Ministry Support,Business,403,Darwin Skedge,501,601,Liane,Darwin
+3,6,7181,101,201,Musical Equipment,304,11/4/2025,Food Pantry,Individual,402,Natka Whilder,502,601,Averill,Natka
+2,9,11744,102,201,Construction Materials,303,10/9/2025,General Church Support,Business,403,Patience Giorgione,501,601,Shurwood,Patience
+3,9,11593,103,203,Musical Equipment,302,11/14/2025,Food Pantry,Individual,403,Collete Rendell,502,601,Arabel,Collete
+3,6,5309,101,202,Construction Materials,304,10/19/2025,Food Pantry,Business,403,Corina Crutchley,502,601,Flor,Corina
+1,10,22854,101,201,Musical Equipment,304,10/31/2025,Building Fund,Business,402,Panchito Cadwell,502,601,Rolfe,Panchito
+1,9,24293,103,203,Food for Pantry,301,11/7/2025,General Church Support,Business,404,Tobe Bolstridge,501,601,Corney,Tobe
+2,9,9771,103,201,Food for Pantry,303,11/10/2025,Youth Ministry Support,Business,401,Demetria Gallelli,502,601,Innis,Demetria
+2,7,22958,102,202,Construction Materials,301,12/27/2025,Youth Ministry Support,Business,404,Wait Chaunce,502,601,Dori,Wait
+2,6,10062,102,204,Food for Pantry,301,12/16/2025,Building Fund,Business,401,Fields Axworthy,501,601,Devonna,Fields
+1,9,17874,102,202,Musical Equipment,301,10/26/2025,General Church Support,Individual,401,Morgun Sprigin,501,601,Shela,Morgun
+3,12,20569,101,204,Musical Equipment,302,11/19/2025,Youth Ministry Support,Business,402,Trescha Balding,501,601,Joye,Trescha
+3,9,23554,102,203,Retreat Center Rental,302,12/15/2025,Building Fund,Individual,403,Lettie Layman,502,601,Ariel,Lettie
+1,12,5442,102,204,Construction Materials,301,12/30/2025,Youth Ministry Support,Individual,403,Cleve Guilloux,502,601,Ailina,Cleve
+1,6,11611,103,204,Musical Equipment,304,9/29/2025,Food Pantry,Individual,403,Lorette Crissil,501,601,Brittan,Lorette
+2,6,8652,102,203,Construction Materials,303,11/21/2025,Building Fund,Individual,404,Karel Helks,502,601,Kristen,Karel
+2,10,17788,101,204,Musical Equipment,302,12/30/2025,General Church Support,Individual,404,Rip Heap,501,601,Renado,Rip
+3,12,15693,102,204,Retreat Center Rental,303,12/6/2025,Youth Ministry Support,Individual,402,Etan Dripps,502,601,Kincaid,Etan
+3,10,7678,102,203,Construction Materials,303,12/20/2025,Youth Ministry Support,Individual,403,Hetty Betteriss,502,601,Eada,Hetty
+2,6,7631,101,202,Musical Equipment,302,11/7/2025,Building Fund,Business,401,Corenda Thickins,501,601,Adelaide,Corenda
+3,8,10829,102,201,Musical Equipment,304,9/25/2025,Food Pantry,Business,404,Lorrie Clac,501,601,Roger,Lorrie
+2,7,11809,102,203,Construction Materials,301,10/3/2025,Youth Ministry Support,Business,401,Prent Huskisson,502,601,Jerrine,Prent
+1,10,9124,102,203,Construction Materials,302,11/28/2025,Youth Ministry Support,Individual,403,Alva de Guerre,502,601,Beltran,Alva
+1,11,24017,101,204,Construction Materials,304,10/5/2025,General Church Support,Business,403,Ciro Bailie,502,601,Patti,Ciro
+1,9,21503,103,202,Musical Equipment,301,11/1/2025,General Church Support,Business,402,Zelma Antonietti,501,601,Artur,Zelma
+2,11,13174,103,204,Food for Pantry,302,10/30/2025,Youth Ministry Support,Business,403,Maddi Crighton,501,601,Odetta,Maddi
+2,12,10167,102,201,Construction Materials,302,10/9/2025,Building Fund,Business,404,Ansel Mirrlees,502,601,Matteo,Ansel
+2,7,12502,101,202,Retreat Center Rental,304,11/14/2025,Building Fund,Individual,401,Janet Straffon,501,601,Lila,Janet
+1,10,21571,103,202,Musical Equipment,303,11/6/2025,General Church Support,Individual,401,Barrett Petel,501,601,Tadio,Barrett
+1,10,4576,102,201,Retreat Center Rental,303,9/28/2025,General Church Support,Individual,404,Herby Bestman,501,601,Antoine,Herby
+1,12,23834,103,203,Food for Pantry,303,11/6/2025,Youth Ministry Support,Business,403,Humfrey Lestrange,502,601,Harri,Humfrey
+2,7,10960,102,203,Construction Materials,301,12/30/2025,Building Fund,Individual,403,Charlot Friberg,501,601,De,Charlot
+2,6,24154,102,203,Construction Materials,301,11/27/2025,Food Pantry,Individual,402,Clem Slowey,502,601,Karlen,Clem
+3,7,5448,101,201,Construction Materials,304,11/16/2025,Youth Ministry Support,Individual,404,Augustina Pettisall,502,601,Karlens,Augustina
+2,9,16162,102,204,Construction Materials,302,10/23/2025,Youth Ministry Support,Business,404,Marcille Hobbema,501,601,Idalia,Marcille
+2,12,14523,101,203,Musical Equipment,303,11/22/2025,General Church Support,Business,404,Muire Geaves,502,601,Pepillo,Muire
+2,8,3572,101,204,Retreat Center Rental,301,11/6/2025,Food Pantry,Individual,404,Sterne Mathivet,502,601,Pammi,Sterne
+2,9,16685,102,203,Retreat Center Rental,302,12/17/2025,Food Pantry,Business,403,Lorie Perkis,501,601,Melba,Lorie
+3,10,20602,103,204,Construction Materials,302,11/21/2025,Food Pantry,Individual,402,Grantley Eddisford,501,601,Armin,Grantley
+2,8,3300,102,204,Food for Pantry,303,11/25/2025,Food Pantry,Individual,401,Garrett Slyman,502,601,Whitney,Garrett
+2,11,9974,101,203,Construction Materials,303,9/26/2025,Food Pantry,Business,403,Jasper Southwick,502,601,Midge,Jasper
+2,8,20779,103,201,Construction Materials,303,12/28/2025,Youth Ministry Support,Business,404,Willdon Moss,501,601,Lettie,Willdon
+2,10,20633,102,203,Food for Pantry,302,11/4/2025,Building Fund,Individual,402,Hannie Crellim,501,601,Marga,Hannie
+2,6,9287,103,203,Retreat Center Rental,303,10/29/2025,Food Pantry,Business,402,Meaghan MacGahy,502,601,Terry,Meaghan
+3,8,3347,102,204,Retreat Center Rental,301,12/12/2025,Food Pantry,Individual,401,Felita Ferier,502,601,Wainwright,Felita
+2,11,5706,101,203,Musical Equipment,303,11/28/2025,General Church Support,Business,401,Shepard Carthew,502,601,Andonis,Shepard
+3,6,4445,101,204,Construction Materials,302,11/20/2025,Youth Ministry Support,Business,402,Zachery Adney,502,601,Jackie,Zachery
+2,11,12824,103,201,Construction Materials,302,11/6/2025,Youth Ministry Support,Business,401,Debee Duiguid,501,601,Carolin,Debee
+1,12,4947,103,202,Retreat Center Rental,301,12/29/2025,Youth Ministry Support,Individual,403,Serene Parks,501,601,Blancha,Serene
+3,8,12156,101,201,Food for Pantry,302,10/28/2025,General Church Support,Business,403,Hal Dybell,502,601,Boyce,Hal
+2,12,22766,101,204,Food for Pantry,303,10/10/2025,Youth Ministry Support,Business,404,Anny Drewett,502,601,Brodie,Anny
+3,9,5275,103,204,Musical Equipment,304,12/8/2025,Food Pantry,Individual,403,Kenna Deal,502,601,Neddy,Kenna
+3,9,15997,102,201,Musical Equipment,303,11/30/2025,Building Fund,Individual,403,Sebastian Matzeitis,501,601,Sidney,Sebastian
+1,9,12669,101,203,Retreat Center Rental,303,9/25/2025,Food Pantry,Individual,403,Rory BoHlingolsen,502,601,Imelda,Rory
+1,7,14087,102,204,Retreat Center Rental,302,12/6/2025,Youth Ministry Support,Individual,404,Haze Dawidowsky,501,601,Pearle,Haze
+1,9,10213,102,203,Construction Materials,302,10/8/2025,Youth Ministry Support,Individual,402,Jerry Kerwood,501,601,Samara,Jerry
+3,7,23215,101,203,Retreat Center Rental,303,10/13/2025,Food Pantry,Business,402,Glenn Mahedy,502,601,Dyan,Glenn
+2,12,19429,102,203,Musical Equipment,301,10/27/2025,Building Fund,Business,404,Tomaso Lonnon,502,601,Conny,Tomaso
+3,10,5665,103,201,Retreat Center Rental,303,12/1/2025,Food Pantry,Individual,404,Cass Bloomfield,502,601,Luisa,Cass
+2,9,13327,102,203,Construction Materials,302,11/12/2025,Youth Ministry Support,Business,401,Lynnett Gerling,502,601,Alysia,Lynnett
+2,12,16681,102,202,Construction Materials,301,12/9/2025,Building Fund,Individual,403,Peggie Munt,501,601,Claudie,Peggie
+2,6,20377,101,201,Retreat Center Rental,304,10/14/2025,Food Pantry,Individual,401,Paco Barrow,501,601,Sherill,Paco
+2,8,19859,101,202,Musical Equipment,302,11/2/2025,Youth Ministry Support,Business,401,Dan Deem,501,601,Rupert,Dan
+2,7,14608,101,201,Construction Materials,304,11/29/2025,Youth Ministry Support,Business,401,Laurence Charlewood,501,601,Dukey,Laurence
+2,9,21805,103,202,Food for Pantry,304,12/30/2025,Food Pantry,Business,402,Robinett Tunbridge,502,601,Denys,Robinett
+1,12,18845,101,202,Construction Materials,304,12/14/2025,Youth Ministry Support,Business,404,Myrah Lisett,501,601,Kiel,Myrah
+3,10,6879,101,202,Food for Pantry,302,11/21/2025,Food Pantry,Individual,402,Vivienne Hurl,502,601,Charles,Vivienne
+2,9,6290,102,201,Construction Materials,304,11/8/2025,Food Pantry,Business,404,Eadie Saylor,501,601,Eden,Eadie
+2,12,18642,103,204,Construction Materials,303,11/18/2025,Food Pantry,Business,402,Viviana Kunze,502,601,Lazarus,Viviana
+3,11,3957,103,203,Construction Materials,303,10/10/2025,Food Pantry,Individual,404,Maison Pauls,502,601,Windham,Maison
+1,9,18935,101,202,Construction Materials,301,11/9/2025,Building Fund,Business,401,Granger Care,501,601,Lyndel,Granger
+2,10,14616,101,204,Construction Materials,302,11/30/2025,Youth Ministry Support,Business,401,Robinett Comoletti,501,601,Pansy,Robinett
+1,10,19624,101,203,Musical Equipment,302,9/24/2025,Food Pantry,Business,404,Engelbert May,501,601,Arabelle,Engelbert
+3,11,4685,103,201,Construction Materials,304,12/4/2025,Building Fund,Individual,404,Gladi Rosoman,501,601,Markos,Gladi
+3,6,14412,103,204,Food for Pantry,301,10/11/2025,General Church Support,Business,402,Ginni Sweetland,501,601,Rosamond,Ginni
+3,11,21624,101,204,Construction Materials,304,9/30/2025,Youth Ministry Support,Business,403,Anett Santino,501,601,Rorke,Anett
+2,12,12891,102,201,Musical Equipment,302,10/5/2025,Building Fund,Business,401,Dania Maund,502,601,Jania,Dania
+3,8,22054,101,201,Retreat Center Rental,302,12/25/2025,General Church Support,Business,402,Albertina Hubbold,501,601,Lukas,Albertina
+3,9,7910,101,202,Food for Pantry,303,9/23/2025,General Church Support,Business,402,Braden McGaughay,501,601,Audry,Braden
+3,12,12045,102,201,Musical Equipment,304,12/8/2025,Building Fund,Business,403,Tod Masse,502,601,Gilda,Tod
+1,6,7241,101,203,Food for Pantry,301,10/21/2025,Building Fund,Business,401,Trstram Pay,502,601,Addy,Trstram
+1,10,15391,102,202,Construction Materials,302,12/30/2025,Youth Ministry Support,Individual,402,Alberto Bruhnsen,501,601,Bennett,Alberto
+1,8,20061,101,203,Food for Pantry,303,10/10/2025,General Church Support,Business,404,Ewell Aizikovich,502,601,Anne,Ewell
+1,7,8851,103,201,Food for Pantry,301,12/28/2025,General Church Support,Individual,402,Putnam Dallywater,501,601,Vikki,Putnam
+3,11,21363,102,201,Food for Pantry,302,10/16/2025,General Church Support,Individual,402,Josey Van Velde,501,601,Hana,Josey
+2,10,15733,101,202,Musical Equipment,303,12/11/2025,Youth Ministry Support,Business,402,Mariel Scotfurth,502,601,Janella,Mariel
+3,9,18854,101,204,Food for Pantry,302,11/5/2025,Youth Ministry Support,Individual,402,Quent Venditto,501,601,Helenelizabeth,Quent
+3,11,10909,103,203,Retreat Center Rental,301,11/17/2025,General Church Support,Individual,403,Cathryn Lindberg,501,601,Georgie,Cathryn
+2,10,23651,101,204,Construction Materials,301,11/16/2025,General Church Support,Individual,401,Nanni Marrion,501,601,Reube,Nanni
+3,8,4967,103,202,Food for Pantry,303,11/8/2025,Youth Ministry Support,Individual,401,Eamon O'Shaughnessy,502,601,Jaquenette,Eamon
+3,6,13012,103,201,Construction Materials,301,11/3/2025,Building Fund,Individual,402,Anabel Medendorp,502,601,Daniela,Anabel
+2,11,19027,101,201,Retreat Center Rental,301,12/14/2025,Building Fund,Individual,404,Kanya Buckleigh,502,601,Lianna,Kanya
+3,8,15682,103,202,Retreat Center Rental,301,11/28/2025,Youth Ministry Support,Individual,402,Marilee Slateford,501,601,Adam,Marilee
+3,10,23924,101,204,Retreat Center Rental,302,12/24/2025,General Church Support,Individual,404,Eldon Sweetman,502,601,Stirling,Eldon
+2,7,7456,102,201,Retreat Center Rental,302,9/26/2025,General Church Support,Individual,402,Thorin Petracco,501,601,Gaynor,Thorin
+2,7,24794,103,202,Construction Materials,301,10/10/2025,Food Pantry,Individual,402,Mar Raeburn,501,601,Leticia,Mar
+3,8,9723,103,201,Retreat Center Rental,303,12/21/2025,General Church Support,Individual,401,Nicolle Hoyes,502,601,Bud,Nicolle
+1,7,16695,103,201,Musical Equipment,303,12/4/2025,Building Fund,Individual,403,Ina Sidney,502,601,Addie,Ina
+2,10,20257,101,202,Food for Pantry,301,11/16/2025,Food Pantry,Individual,403,Etti Lippitt,502,601,Lynnell,Etti
+2,8,7808,103,201,Musical Equipment,304,12/16/2025,Youth Ministry Support,Individual,402,Devin Reyson,502,601,Sandie,Devin
+1,6,22634,102,202,Construction Materials,302,11/26/2025,Food Pantry,Business,403,Audy Monni,502,601,Papagena,Audy
+1,9,10122,102,203,Food for Pantry,303,11/8/2025,Building Fund,Individual,404,Dav Allcoat,501,601,Raddie,Dav
+2,9,8516,101,203,Musical Equipment,301,11/24/2025,Building Fund,Business,401,Doralin Lardeur,501,601,Yanaton,Doralin
+1,10,17364,101,203,Retreat Center Rental,302,10/9/2025,Building Fund,Business,404,Bessie Oddey,501,601,Danni,Bessie
+3,12,17924,103,204,Construction Materials,301,10/9/2025,Building Fund,Business,403,Darya Dimic,502,601,Gilberta,Darya
+1,8,13152,102,202,Retreat Center Rental,302,9/22/2025,General Church Support,Individual,404,Fransisco Stritton,502,601,Kaylil,Fransisco
+3,11,19380,101,204,Musical Equipment,304,10/11/2025,Food Pantry,Business,404,Basile Bruin,501,601,Megan,Basile
+2,12,24626,102,204,Food for Pantry,301,9/28/2025,General Church Support,Individual,403,Bord Dyet,501,601,Cesare,Bord
+3,10,15693,101,204,Construction Materials,303,11/22/2025,General Church Support,Business,402,Maiga MacGovern,502,601,Lucila,Maiga
+2,11,15886,101,202,Construction Materials,301,11/22/2025,General Church Support,Individual,402,Janelle MacCahey,502,601,Kayley,Janelle
+1,7,16417,102,201,Retreat Center Rental,301,10/10/2025,Food Pantry,Individual,401,Michal Crummey,501,601,Boony,Michal
+1,11,16647,103,204,Food for Pantry,301,10/7/2025,Food Pantry,Business,404,Chris Munkton,502,601,Nelli,Chris
+3,7,5479,101,202,Musical Equipment,304,11/15/2025,Youth Ministry Support,Business,404,Dollie Reyson,501,601,Noemi,Dollie
+3,7,7821,101,202,Musical Equipment,304,12/2/2025,Youth Ministry Support,Individual,402,Lois Wilmore,501,601,Tootsie,Lois
+3,6,5835,102,204,Retreat Center Rental,301,10/6/2025,Food Pantry,Business,403,Billy De Vries,502,601,Verla,Billy
+3,6,13869,102,201,Food for Pantry,301,12/1/2025,Youth Ministry Support,Individual,404,Vanya Willman,502,601,Bay,Vanya
+3,12,10930,102,202,Musical Equipment,304,11/20/2025,General Church Support,Individual,402,Dorthy Le Friec,501,601,Stephanie,Dorthy
+1,9,12533,102,204,Musical Equipment,302,12/22/2025,Youth Ministry Support,Business,403,Bellina O'Cassidy,501,601,Esmaria,Bellina
+3,10,13853,102,201,Musical Equipment,304,11/14/2025,General Church Support,Business,403,Cathyleen Robathon,501,601,Susette,Cathyleen
+3,7,13140,101,201,Musical Equipment,303,9/27/2025,General Church Support,Business,402,Gabbey Leathart,502,601,Gabriello,Gabbey
+1,10,7721,101,202,Retreat Center Rental,303,11/1/2025,Building Fund,Individual,403,Kaila Gaynsford,502,601,Blanche,Kaila
+3,9,5508,102,201,Construction Materials,302,10/16/2025,General Church Support,Business,402,Ilene Larmett,502,601,Archaimbaud,Ilene
+3,11,8118,102,204,Food for Pantry,301,11/12/2025,Building Fund,Individual,402,Floris Bleas,502,601,Gilli,Floris
+2,6,24520,102,203,Food for Pantry,303,9/30/2025,Food Pantry,Business,402,Jacquelynn Penna,501,601,Winny,Jacquelynn
+1,7,5656,101,204,Construction Materials,301,12/9/2025,Food Pantry,Business,403,Rania Matisoff,502,601,Clint,Rania
+2,9,3660,102,203,Construction Materials,301,12/26/2025,Building Fund,Individual,401,Jena Baston,501,601,Arlina,Jena
+3,11,4755,103,204,Food for Pantry,304,12/13/2025,Youth Ministry Support,Individual,401,Arturo Defries,502,601,Wandis,Arturo
+3,12,19171,102,203,Food for Pantry,303,12/14/2025,Youth Ministry Support,Business,401,Elladine Wasbrough,501,601,Ali,Elladine
+3,10,11668,103,204,Construction Materials,302,9/22/2025,Youth Ministry Support,Business,403,Randy Shelf,501,601,Cary,Randy
+1,9,20367,103,201,Construction Materials,301,11/17/2025,Food Pantry,Individual,401,Katherina Tullis,502,601,Irina,Katherina
+1,12,18090,103,201,Construction Materials,302,11/3/2025,Youth Ministry Support,Business,402,Xylina Mahomet,502,601,Denys,Xylina
+2,11,3362,101,204,Food for Pantry,304,11/16/2025,Building Fund,Business,401,Evita Schimpke,501,601,Jemie,Evita
+2,11,20212,103,201,Musical Equipment,301,9/24/2025,Building Fund,Business,401,Grier Malecky,502,601,Newton,Grier
+3,11,9960,103,204,Musical Equipment,304,12/28/2025,Youth Ministry Support,Business,403,Lorry Ratledge,501,601,Nonie,Lorry
+2,7,16160,102,202,Construction Materials,303,11/2/2025,Food Pantry,Business,402,Drucie Gouth,501,601,Filbert,Drucie
+2,8,14230,102,201,Food for Pantry,304,12/5/2025,Food Pantry,Business,404,Christa Poxon,502,601,Georgy,Christa
+3,11,8444,101,201,Construction Materials,304,12/3/2025,General Church Support,Individual,404,Massimiliano Phipps,501,601,Marcel,Massimiliano
+2,11,19799,102,204,Construction Materials,302,10/1/2025,General Church Support,Individual,404,Freemon Danielovitch,502,601,Ranique,Freemon
+3,9,16111,102,204,Retreat Center Rental,303,11/18/2025,Building Fund,Individual,404,Gunter Hasling,502,601,Gardie,Gunter
+1,7,8333,101,203,Food for Pantry,302,11/22/2025,Youth Ministry Support,Individual,403,Corey Selburn,502,601,Audrye,Corey
+2,6,5070,103,202,Construction Materials,304,11/2/2025,Building Fund,Individual,401,Giacopo Makepeace,501,601,Harri,Giacopo
+1,11,16302,102,202,Food for Pantry,303,12/11/2025,Youth Ministry Support,Individual,402,Natal Leale,501,601,Nikolaus,Natal
+2,8,9296,102,203,Construction Materials,304,12/11/2025,General Church Support,Business,403,Zita Boam,501,601,Siward,Zita
+2,11,7453,102,203,Musical Equipment,302,10/20/2025,Youth Ministry Support,Individual,404,Gerald Appleby,501,601,Courtenay,Gerald
+1,6,9742,103,204,Food for Pantry,303,11/29/2025,Building Fund,Business,403,Darsey Aronovitz,502,601,Dorena,Darsey
+2,7,13926,101,203,Retreat Center Rental,301,12/26/2025,Building Fund,Individual,404,Kim McLucas,501,601,Claudian,Kim
+1,6,5509,102,204,Musical Equipment,304,12/8/2025,General Church Support,Individual,402,Melisse Guilliatt,501,601,Kennith,Melisse
+2,8,23163,101,203,Retreat Center Rental,303,11/21/2025,General Church Support,Business,401,Barbey Feore,501,601,Ruby,Barbey
+1,11,4795,101,203,Musical Equipment,303,12/19/2025,Youth Ministry Support,Individual,402,Waite Shorto,502,601,Melisse,Waite
+2,11,22645,101,201,Retreat Center Rental,304,10/6/2025,General Church Support,Business,403,Aleda Courtier,501,601,Jeanine,Aleda
+3,8,3653,101,202,Musical Equipment,302,12/14/2025,Building Fund,Individual,401,Dalli Trustey,501,601,Lawry,Dalli
+3,9,16440,103,201,Food for Pantry,304,11/10/2025,Youth Ministry Support,Business,404,Maible Embleton,502,601,Cortney,Maible
+3,9,6736,102,203,Construction Materials,304,9/28/2025,Youth Ministry Support,Business,404,Herrick Swinbourne,502,601,Tabbitha,Herrick
+2,10,9217,103,203,Food for Pantry,301,10/21/2025,Youth Ministry Support,Individual,401,Henrie Manketell,501,601,Kyle,Henrie
+2,11,24758,103,202,Construction Materials,301,10/24/2025,General Church Support,Business,401,Ag Scrivinor,502,601,Siana,Ag
+1,8,7765,103,204,Retreat Center Rental,304,11/7/2025,Youth Ministry Support,Individual,404,Ceil Nelmes,501,601,Kendall,Ceil
+3,8,24333,102,203,Food for Pantry,304,12/16/2025,Youth Ministry Support,Business,404,Janene Reiner,502,601,Randell,Janene
+1,8,22631,102,202,Food for Pantry,303,10/19/2025,Food Pantry,Business,403,Leigh Cottingham,501,601,Lorraine,Leigh
+1,12,10179,101,204,Construction Materials,302,9/28/2025,General Church Support,Business,404,Corrinne Semorad,502,601,Nesta,Corrinne
+3,10,16947,102,202,Retreat Center Rental,303,11/7/2025,Youth Ministry Support,Business,401,Beverlee Corcoran,502,601,Austin,Beverlee
+3,10,10291,102,203,Construction Materials,302,11/5/2025,Building Fund,Individual,403,Evangeline Aslet,502,601,Rudiger,Evangeline
+3,11,17105,103,204,Musical Equipment,301,10/20/2025,General Church Support,Business,403,Ross Juszczyk,501,601,Raimondo,Ross
+1,12,10186,102,202,Construction Materials,302,9/24/2025,Food Pantry,Business,403,Avictor Dragge,501,601,Andrus,Avictor
+1,8,9434,102,203,Retreat Center Rental,304,12/15/2025,Building Fund,Business,403,Caitrin Frodsham,501,601,Ninon,Caitrin
+2,7,24110,102,204,Construction Materials,303,9/28/2025,Building Fund,Business,403,Anissa Milland,501,601,Katey,Anissa
+3,9,10208,102,201,Retreat Center Rental,303,10/10/2025,General Church Support,Business,403,Jeramie Beaten,502,601,Merola,Jeramie
+1,12,20351,101,203,Food for Pantry,301,9/27/2025,Building Fund,Business,402,Karlen Lyttle,502,601,Kristoffer,Karlen
+2,9,17102,101,204,Construction Materials,302,11/26/2025,Youth Ministry Support,Individual,402,Elden Seivertsen,501,601,Prince,Elden
+1,11,13304,103,204,Food for Pantry,304,11/14/2025,General Church Support,Individual,404,Webb Bigland,501,601,Petronia,Webb
+2,11,17294,102,204,Construction Materials,304,11/11/2025,General Church Support,Individual,403,Brand Giannotti,502,601,Filmer,Brand
+3,12,17129,101,204,Retreat Center Rental,304,11/28/2025,Youth Ministry Support,Business,403,Rubia Folker,501,601,Elton,Rubia
+3,11,23314,102,201,Food for Pantry,302,10/9/2025,Food Pantry,Business,404,Siobhan Breslin,502,601,Julian,Siobhan
+3,11,24994,102,201,Retreat Center Rental,303,10/21/2025,Food Pantry,Individual,404,Sybil Shropshire,501,601,Gerhardt,Sybil
+3,6,10023,102,203,Food for Pantry,303,11/5/2025,Youth Ministry Support,Business,402,Pooh Vidloc,501,601,Wilow,Pooh
+3,6,4064,103,204,Retreat Center Rental,302,10/22/2025,Food Pantry,Individual,404,Nan Steward,502,601,Drona,Nan
+2,10,4061,102,203,Musical Equipment,302,12/24/2025,General Church Support,Individual,403,Louise Sirkett,501,601,Pen,Louise
+1,12,3189,102,203,Food for Pantry,302,10/9/2025,General Church Support,Individual,401,Julianne Whitmell,501,601,Millicent,Julianne
+3,9,15104,103,203,Retreat Center Rental,304,11/17/2025,General Church Support,Individual,402,Bendix Coysh,501,601,Melba,Bendix
+2,8,14232,102,202,Retreat Center Rental,303,12/10/2025,Youth Ministry Support,Individual,401,Blithe Bertson,502,601,Blondell,Blithe
+2,9,16798,101,201,Retreat Center Rental,304,12/28/2025,Food Pantry,Individual,402,Bobbi Lumley,502,601,Brandy,Bobbi
+1,9,5229,102,201,Musical Equipment,304,10/13/2025,Youth Ministry Support,Business,402,Cortie Boumphrey,501,601,Darn,Cortie
+2,7,24444,103,202,Food for Pantry,301,12/15/2025,Youth Ministry Support,Business,401,Maurits Rivalant,501,601,Pyotr,Maurits
+2,9,16583,101,202,Construction Materials,302,12/12/2025,Food Pantry,Individual,402,Norby Malin,501,601,Godwin,Norby
+2,11,22868,101,203,Food for Pantry,303,12/12/2025,Food Pantry,Individual,404,Pattie Swafield,502,601,Ines,Pattie
+3,12,22785,103,202,Food for Pantry,302,12/21/2025,General Church Support,Individual,402,Osbert Lambkin,501,601,Dean,Osbert
+1,12,17693,102,202,Musical Equipment,303,11/22/2025,General Church Support,Business,403,Danya Cisar,501,601,Janette,Danya
+1,7,13655,102,202,Musical Equipment,304,10/17/2025,Building Fund,Individual,404,Roxane Brewitt,502,601,Modestine,Roxane
+1,9,8255,101,203,Musical Equipment,301,10/2/2025,Building Fund,Business,404,Tracy Helkin,501,601,Lacey,Tracy
+1,11,4083,103,201,Food for Pantry,302,11/25/2025,General Church Support,Individual,401,Crista Ordemann,502,601,Neill,Crista
+3,10,24206,102,204,Retreat Center Rental,304,10/8/2025,Food Pantry,Business,404,Wilton Carnegie,502,601,Ivette,Wilton
+1,8,14141,103,202,Retreat Center Rental,304,12/1/2025,Building Fund,Business,403,Marsh Sturney,501,601,Ruby,Marsh
+2,9,7527,101,204,Construction Materials,301,12/7/2025,Food Pantry,Individual,401,Godfry Cathie,502,601,Beck,Godfry
+2,9,7731,103,204,Construction Materials,303,10/30/2025,General Church Support,Business,403,Ezmeralda Gookes,501,601,Fernande,Ezmeralda
+2,6,9483,102,203,Retreat Center Rental,304,10/7/2025,General Church Support,Individual,404,Sarette O'Mailey,502,601,Nisse,Sarette
+3,8,13476,103,203,Musical Equipment,301,11/24/2025,Building Fund,Individual,403,Dari Ilchenko,501,601,Lorna,Dari
+1,8,16035,103,203,Construction Materials,303,9/22/2025,Building Fund,Business,401,Licha Galiford,502,601,Chrisy,Licha
+3,11,9907,102,202,Construction Materials,301,12/26/2025,General Church Support,Individual,403,Franky Freake,502,601,Zelda,Franky
+3,6,14085,102,202,Food for Pantry,301,11/14/2025,Youth Ministry Support,Individual,404,Seana Abrams,502,601,Siobhan,Seana
+3,6,20931,101,201,Food for Pantry,302,10/5/2025,Youth Ministry Support,Business,403,Claire Bartosiak,501,601,Dario,Claire
+1,9,10650,103,202,Musical Equipment,303,11/18/2025,Building Fund,Business,401,Scotty Woodwind,501,601,Stevana,Scotty
+1,10,20119,102,201,Food for Pantry,304,12/13/2025,Youth Ministry Support,Business,403,Barbee Louth,502,601,Hyacinthie,Barbee
+2,6,18277,103,201,Retreat Center Rental,301,10/8/2025,Building Fund,Business,404,Osbert Redfern,501,601,Lucas,Osbert
+1,7,4291,103,203,Construction Materials,304,9/22/2025,General Church Support,Individual,404,Murdock Fretwell,502,601,Conni,Murdock
+3,10,14512,101,204,Construction Materials,301,9/22/2025,Youth Ministry Support,Business,401,Gabbey Hempshall,502,601,Minny,Gabbey
+3,12,13239,102,203,Retreat Center Rental,301,11/21/2025,Food Pantry,Individual,404,Angy Slide,502,601,Willie,Angy
+1,7,19594,101,202,Construction Materials,301,12/17/2025,Building Fund,Business,404,Sena Dunsmore,501,601,Yard,Sena
+2,6,21069,103,204,Musical Equipment,301,11/22/2025,General Church Support,Business,403,Magnum Reach,502,601,Dane,Magnum
+1,11,24268,103,203,Construction Materials,302,10/20/2025,General Church Support,Individual,403,Gaspar Manoelli,502,601,Artemus,Gaspar
+2,8,9139,102,202,Construction Materials,304,12/18/2025,Youth Ministry Support,Individual,402,Aharon Hessel,502,601,Matthaeus,Aharon
+1,6,9505,103,201,Food for Pantry,304,10/28/2025,Building Fund,Business,404,Calida O'Hickee,501,601,Siward,Calida
+2,7,18235,103,201,Construction Materials,304,12/26/2025,Food Pantry,Business,401,Laurens Sydall,501,601,Keenan,Laurens
+1,9,4576,101,202,Musical Equipment,302,11/15/2025,Building Fund,Business,404,Meriel Rottcher,501,601,Ashly,Meriel
+3,10,3100,103,203,Food for Pantry,303,10/12/2025,Food Pantry,Individual,402,Frasco Gibling,502,601,Megan,Frasco
+1,12,9189,103,203,Construction Materials,304,10/25/2025,Youth Ministry Support,Individual,402,Emmalee Taw,502,601,Erinna,Emmalee
+3,8,10859,101,203,Food for Pantry,301,12/23/2025,Building Fund,Business,403,Darelle Aleswell,502,601,Sandy,Darelle
+2,12,4591,103,203,Retreat Center Rental,304,10/26/2025,Building Fund,Business,403,Loralie Ducroe,502,601,Yolande,Loralie
+3,9,9696,101,201,Musical Equipment,304,12/18/2025,Building Fund,Business,401,Odette Hayward,502,601,Kayla,Odette
+1,7,22411,103,204,Food for Pantry,303,11/12/2025,Building Fund,Business,401,Claire Garvey,501,601,Lorrie,Claire
+3,11,12698,101,202,Retreat Center Rental,301,12/4/2025,Food Pantry,Business,402,Conny Higounet,501,601,Carlye,Conny
+2,7,10434,102,203,Construction Materials,301,12/29/2025,Youth Ministry Support,Individual,401,Murdoch Haselgrove,501,601,Ariel,Murdoch
+2,9,9282,102,203,Musical Equipment,304,12/4/2025,General Church Support,Individual,401,Linnell Wison,501,601,Quintilla,Linnell
+2,10,15347,102,202,Retreat Center Rental,303,10/15/2025,Food Pantry,Individual,403,Giovanni Ringsell,501,601,Lila,Giovanni
+2,10,5376,102,202,Construction Materials,301,12/19/2025,Building Fund,Individual,403,Hagen Mahedy,502,601,Sky,Hagen
+3,8,24476,102,204,Retreat Center Rental,304,11/12/2025,General Church Support,Business,401,Blake Millbank,501,601,Lorelle,Blake
+2,12,19301,102,204,Food for Pantry,301,11/4/2025,General Church Support,Individual,404,Daryl Revill,501,601,Laurence,Daryl
+1,7,23895,102,202,Retreat Center Rental,301,10/4/2025,Youth Ministry Support,Business,404,Kari O'Crigane,501,601,Ira,Kari
+2,6,21178,103,204,Food for Pantry,303,10/11/2025,Youth Ministry Support,Individual,402,Hagen Saiz,501,601,Addia,Hagen
+3,8,12356,103,201,Construction Materials,303,11/8/2025,General Church Support,Business,404,Aarika MacCallister,501,601,Wilfrid,Aarika
+1,6,13370,103,204,Musical Equipment,301,10/15/2025,Building Fund,Individual,404,Silvan Mobius,501,601,Kiah,Silvan
+2,11,11973,102,202,Musical Equipment,303,12/20/2025,General Church Support,Individual,401,Betsey Rooze,501,601,Bettye,Betsey
+2,12,10542,103,202,Musical Equipment,304,11/6/2025,Food Pantry,Individual,402,Carley Webberley,501,601,Haslett,Carley
+3,12,13442,102,203,Retreat Center Rental,304,12/4/2025,Food Pantry,Individual,401,Ky Leinster,502,601,Bonnibelle,Ky
+2,9,4057,103,201,Food for Pantry,304,11/23/2025,Building Fund,Individual,402,Grethel Sedgmond,502,601,Werner,Grethel
+1,12,8926,102,202,Musical Equipment,304,10/25/2025,Youth Ministry Support,Individual,404,Faydra Ridsdell,501,601,Katherine,Faydra
+3,10,20831,103,203,Retreat Center Rental,302,12/19/2025,Youth Ministry Support,Business,404,Mirilla Antonnikov,501,601,Corey,Mirilla
+1,9,12905,103,202,Food for Pantry,303,9/28/2025,Building Fund,Individual,404,Jaimie Pearsall,502,601,Ginevra,Jaimie
+1,11,24586,103,202,Musical Equipment,302,9/30/2025,General Church Support,Individual,401,Noelle Mackerel,501,601,Datha,Noelle
+2,8,6914,101,201,Retreat Center Rental,302,10/15/2025,Youth Ministry Support,Individual,403,Gerhardt Ebbage,501,601,Enrique,Gerhardt
+3,7,11630,102,201,Food for Pantry,303,10/24/2025,Food Pantry,Business,402,Raff Ormerod,502,601,Lancelot,Raff
+1,6,9206,103,202,Retreat Center Rental,304,10/3/2025,Building Fund,Business,402,Jacintha Whitloe,501,601,Pincas,Jacintha
+1,12,15828,103,201,Construction Materials,302,12/20/2025,General Church Support,Individual,402,Kylie Heaviside,502,601,Major,Kylie
+3,12,9678,102,202,Retreat Center Rental,302,10/7/2025,General Church Support,Business,402,Brnaby Wawer,501,601,Chris,Brnaby
+1,8,19935,102,203,Musical Equipment,302,12/30/2025,Youth Ministry Support,Individual,402,Shel Hardistry,502,601,Bee,Shel
+2,8,21418,102,201,Construction Materials,301,11/22/2025,General Church Support,Business,404,Valida Lowles,502,601,Napoleon,Valida
+2,9,6549,102,204,Construction Materials,302,11/17/2025,Food Pantry,Business,402,Inna Roggeman,501,601,Em,Inna
+1,9,18436,103,204,Construction Materials,302,11/22/2025,Building Fund,Business,404,Ollie Mattielli,501,601,Gabbie,Ollie
+2,7,9137,101,204,Food for Pantry,301,11/4/2025,Building Fund,Business,404,Vina Osmar,501,601,Charyl,Vina
+1,7,10377,102,203,Retreat Center Rental,303,12/3/2025,Building Fund,Individual,403,Stavros Boeck,502,601,Donny,Stavros
+3,9,22178,103,201,Food for Pantry,301,11/5/2025,Youth Ministry Support,Business,402,Kikelia Emms,501,601,Morgan,Kikelia
+1,10,18782,101,202,Musical Equipment,303,12/1/2025,Youth Ministry Support,Individual,401,Dodie Mignot,501,601,Osbert,Dodie
+1,12,18340,102,201,Food for Pantry,304,11/23/2025,Youth Ministry Support,Individual,404,Katerina Mickan,501,601,Stanfield,Katerina
+2,10,17599,101,202,Musical Equipment,301,9/30/2025,General Church Support,Individual,403,Conrade Devo,502,601,Redford,Conrade
+2,9,22502,102,202,Retreat Center Rental,304,11/10/2025,Youth Ministry Support,Individual,401,Tabitha Kynston,501,601,Kincaid,Tabitha
+3,8,11925,101,204,Food for Pantry,303,10/31/2025,Building Fund,Individual,402,Barnett Fillingham,502,601,Ronnie,Barnett
+3,8,3962,102,203,Food for Pantry,304,12/7/2025,General Church Support,Business,402,Delphinia Timson,501,601,Jessika,Delphinia
+2,7,15954,101,201,Musical Equipment,301,11/29/2025,Food Pantry,Business,403,Kare Godbehere,502,601,Samuele,Kare
+1,8,7516,103,203,Construction Materials,303,10/22/2025,Food Pantry,Individual,404,Corabella Rawdales,502,601,Preston,Corabella
+3,11,5005,101,203,Construction Materials,304,12/4/2025,Building Fund,Individual,404,Ignazio Causey,501,601,Hunter,Ignazio
+2,8,14510,103,202,Musical Equipment,304,11/23/2025,Youth Ministry Support,Individual,402,Pepito Topaz,501,601,Grannie,Pepito
+1,9,5968,102,201,Construction Materials,301,9/29/2025,General Church Support,Individual,404,Pietrek Camerello,501,601,Gardy,Pietrek
+3,7,22435,102,202,Retreat Center Rental,304,11/16/2025,Building Fund,Business,402,Alexis Connell,502,601,Marji,Alexis
+3,12,11099,102,203,Retreat Center Rental,304,12/9/2025,General Church Support,Business,401,Harrie Walster,502,601,Levi,Harrie
+3,7,9362,101,204,Musical Equipment,304,11/9/2025,Food Pantry,Business,404,Axel MacCrosson,502,601,Wilone,Axel
+3,11,8402,102,201,Food for Pantry,301,11/13/2025,General Church Support,Individual,402,Arni Arundel,501,601,Demetris,Arni
+2,10,20383,103,203,Retreat Center Rental,302,11/11/2025,Food Pantry,Business,401,Shae Brill,501,601,Mabel,Shae
+1,11,9999,102,204,Construction Materials,302,11/11/2025,Food Pantry,Individual,401,Heath Stede,502,601,Hart,Heath
+3,7,6284,101,204,Construction Materials,301,11/26/2025,Food Pantry,Individual,404,Hill Ybarra,502,601,Ava,Hill
+3,12,6383,101,204,Food for Pantry,304,10/12/2025,General Church Support,Individual,401,Marrilee Ruddin,501,601,Ranee,Marrilee
+3,11,10653,102,204,Retreat Center Rental,302,10/27/2025,General Church Support,Individual,403,Hyacintha Hansford,502,601,Martita,Hyacintha
+1,8,10633,103,203,Musical Equipment,302,11/1/2025,Food Pantry,Business,404,Antin Rudkin,501,601,Clevey,Antin
+2,9,3663,103,202,Food for Pantry,304,11/1/2025,Food Pantry,Individual,404,Maxie Sprakes,501,601,Barth,Maxie
+3,11,15252,103,201,Construction Materials,304,10/27/2025,Youth Ministry Support,Individual,402,Enrico Hatcher,501,601,Giselbert,Enrico
+2,7,22222,102,204,Retreat Center Rental,301,12/27/2025,Food Pantry,Business,403,Benedicta Bassick,501,601,Stacee,Benedicta
+3,10,4536,102,204,Retreat Center Rental,302,11/18/2025,Food Pantry,Business,404,Rube Badgers,502,601,Darwin,Rube
+3,8,12207,103,202,Construction Materials,302,9/28/2025,Food Pantry,Business,401,Tad Quoit,501,601,Denni,Tad
+3,12,10808,101,202,Food for Pantry,301,10/24/2025,Food Pantry,Business,402,Ellene MacGaughy,502,601,Olenka,Ellene
+3,6,20675,102,203,Construction Materials,302,9/22/2025,General Church Support,Individual,404,Burton Coalburn,501,601,Douglass,Burton
+3,12,16627,103,202,Construction Materials,303,11/16/2025,Food Pantry,Business,402,Gustavo Bassingden,502,601,Roldan,Gustavo
+2,6,19491,101,203,Food for Pantry,301,11/11/2025,Youth Ministry Support,Individual,401,Lauree Lainton,501,601,Adelind,Lauree
+1,9,8556,103,204,Retreat Center Rental,304,12/28/2025,Building Fund,Individual,402,Carolin Juckes,501,601,Gabriele,Carolin
+2,7,23776,101,203,Food for Pantry,302,10/9/2025,General Church Support,Business,402,Rayna Drohane,501,601,Karlis,Rayna
+2,9,3938,101,202,Retreat Center Rental,303,11/24/2025,Youth Ministry Support,Business,404,Shalna Galland,501,601,Conni,Shalna
+1,11,21210,102,201,Musical Equipment,304,10/12/2025,Building Fund,Individual,403,Tandi Capes,501,601,Staci,Tandi
+2,7,23150,103,201,Construction Materials,303,10/5/2025,Youth Ministry Support,Business,404,Alejandra Grigoriev,501,601,Carley,Alejandra
+2,11,22139,102,201,Construction Materials,302,10/3/2025,Building Fund,Business,403,Birdie English,502,601,Carmella,Birdie
+2,7,23169,102,201,Musical Equipment,302,12/30/2025,Building Fund,Individual,401,Row Prendergrast,501,601,Ax,Row
+2,11,19110,103,204,Retreat Center Rental,302,11/8/2025,Building Fund,Individual,401,Bess Vankeev,501,601,Jeremy,Bess
+1,9,6772,101,202,Food for Pantry,301,12/20/2025,Building Fund,Individual,402,Bernadine Piers,502,601,Paulie,Bernadine
+3,8,12431,103,202,Construction Materials,304,9/26/2025,General Church Support,Business,402,Joceline Enoksson,501,601,Amil,Joceline
+2,12,23806,103,204,Retreat Center Rental,304,11/30/2025,Youth Ministry Support,Business,401,Karim MacGaffey,502,601,Laure,Karim
+3,6,16015,101,203,Food for Pantry,301,12/13/2025,Food Pantry,Business,401,Kelsey Mullin,502,601,Dede,Kelsey
+3,8,14983,102,202,Construction Materials,301,11/2/2025,Building Fund,Individual,401,Rafaelita Dreghorn,502,601,Prentice,Rafaelita
+1,9,24305,101,204,Retreat Center Rental,304,11/5/2025,Building Fund,Business,404,Annamaria Burnsyde,501,601,Cindie,Annamaria
+2,10,5416,102,201,Retreat Center Rental,301,12/14/2025,Food Pantry,Business,404,Junette Beretta,502,601,Mordecai,Junette
+2,10,24415,103,203,Construction Materials,304,9/29/2025,General Church Support,Business,402,Kacy Shall,502,601,Timotheus,Kacy
+3,12,13102,101,201,Food for Pantry,303,11/5/2025,Building Fund,Individual,403,Chrysler Knudsen,501,601,Thea,Chrysler
+2,11,23176,102,202,Retreat Center Rental,304,12/9/2025,Food Pantry,Individual,402,Crichton Grolle,501,601,Harley,Crichton
+2,9,24182,101,201,Food for Pantry,304,10/12/2025,Youth Ministry Support,Business,401,Gwendolen Lyfield,502,601,Louise,Gwendolen
+3,9,18002,103,202,Construction Materials,304,11/24/2025,Food Pantry,Business,403,Loralie Houlridge,501,601,Celina,Loralie
+3,11,9793,103,204,Construction Materials,302,11/1/2025,General Church Support,Business,401,Alonso Banger,501,601,Sibyl,Alonso
+1,7,16480,103,203,Retreat Center Rental,301,11/20/2025,Youth Ministry Support,Business,401,Romeo Fawbert,502,601,Casi,Romeo
+3,10,6230,103,202,Retreat Center Rental,301,11/25/2025,Building Fund,Individual,402,Donn Snawden,502,601,Kerrie,Donn
+2,7,19390,101,202,Construction Materials,301,12/10/2025,Youth Ministry Support,Individual,404,Melodee Charlin,502,601,Erick,Melodee
+2,6,6284,102,204,Retreat Center Rental,302,12/19/2025,Building Fund,Individual,401,Shirleen Daouse,502,601,Bondie,Shirleen
+3,6,19421,101,204,Retreat Center Rental,303,12/5/2025,General Church Support,Business,403,Marc Bratton,502,601,Efrem,Marc
+2,6,8930,101,201,Construction Materials,304,11/23/2025,Food Pantry,Business,404,Ogdan Pridding,501,601,Sindee,Ogdan
+3,11,16127,102,203,Musical Equipment,302,12/6/2025,General Church Support,Individual,401,Parke Probey,502,601,Regan,Parke
+1,10,6934,103,201,Construction Materials,302,10/13/2025,Building Fund,Business,403,Tracie Eames,502,601,Genovera,Tracie
+2,12,14806,102,204,Retreat Center Rental,302,11/29/2025,Youth Ministry Support,Business,402,Alison Michiel,502,601,Alexandros,Alison
+2,9,4627,102,202,Food for Pantry,302,10/20/2025,Food Pantry,Individual,401,Zebadiah Burton,501,601,Godart,Zebadiah
+1,7,24202,102,202,Construction Materials,301,10/22/2025,Building Fund,Individual,402,Jeanine McCague,502,601,Trudy,Jeanine
+1,10,3275,102,204,Construction Materials,304,11/17/2025,Food Pantry,Individual,403,Fernandina Jones,502,601,Madlen,Fernandina
+3,6,4038,101,201,Food for Pantry,301,10/13/2025,General Church Support,Business,401,Odette Manderson,502,601,Lira,Odette
+3,11,11808,102,204,Food for Pantry,301,12/5/2025,Building Fund,Individual,401,Ottilie Blakely,501,601,Oran,Ottilie
+1,12,24961,102,204,Food for Pantry,304,11/18/2025,Food Pantry,Business,402,Mariejeanne Pucker,502,601,Dunstan,Mariejeanne
+1,8,4579,103,204,Construction Materials,303,10/3/2025,Youth Ministry Support,Individual,403,Cameron Whapples,501,601,Bendite,Cameron
+1,11,8708,101,204,Retreat Center Rental,301,10/8/2025,Youth Ministry Support,Individual,404,Calv Reihm,501,601,Anatole,Calv
+3,8,15697,103,201,Food for Pantry,302,11/28/2025,General Church Support,Individual,401,Roseline Chesnay,501,601,Nona,Roseline
+1,11,16218,102,204,Musical Equipment,303,12/23/2025,General Church Support,Business,403,Janith May,501,601,Frannie,Janith
+2,6,3557,101,201,Musical Equipment,304,12/12/2025,Building Fund,Individual,403,Dyane Mylan,502,601,Mead,Dyane
+3,9,20084,103,203,Construction Materials,304,12/8/2025,Building Fund,Individual,403,Bart Kalewe,502,601,Shurlocke,Bart
+3,8,22026,103,202,Construction Materials,302,12/19/2025,Building Fund,Individual,404,Gordon Basso,501,601,El,Gordon
+3,12,22528,103,203,Food for Pantry,302,10/10/2025,General Church Support,Business,403,Constantina Markl,501,601,Dorine,Constantina
+2,8,22484,102,203,Construction Materials,302,10/14/2025,Youth Ministry Support,Individual,402,Gerrilee Baumler,502,601,Pall,Gerrilee
+3,12,20324,103,203,Construction Materials,304,12/2/2025,General Church Support,Individual,401,Geralda Connett,501,601,Lesya,Geralda
+2,10,14524,101,204,Construction Materials,302,11/3/2025,Building Fund,Business,401,Yevette Linkie,501,601,Worth,Yevette
+2,11,5731,103,203,Construction Materials,303,9/23/2025,Food Pantry,Individual,404,Arluene Whitmore,501,601,Jeannine,Arluene
+3,9,17278,102,204,Food for Pantry,304,11/5/2025,Food Pantry,Business,403,Gretchen D'Aulby,501,601,Tades,Gretchen
+3,10,20271,102,204,Food for Pantry,302,12/21/2025,Food Pantry,Individual,404,Inness Chaffin,501,601,Caryl,Inness
+2,6,17992,103,204,Retreat Center Rental,302,12/18/2025,Youth Ministry Support,Business,403,Jimmie Tidmas,502,601,Coralyn,Jimmie
+1,12,10948,103,201,Food for Pantry,302,11/12/2025,Youth Ministry Support,Business,401,Catlee Capp,501,601,Natka,Catlee
+2,12,13991,101,202,Musical Equipment,302,10/15/2025,Youth Ministry Support,Individual,401,Markus Myall,502,601,Sheryl,Markus
+2,9,8423,101,203,Retreat Center Rental,303,11/30/2025,General Church Support,Business,401,Filmer Leidecker,501,601,Claudianus,Filmer
+2,11,17232,101,203,Musical Equipment,303,12/11/2025,Building Fund,Individual,402,Malissa Baumer,501,601,Peggy,Malissa
+2,10,23345,102,202,Musical Equipment,301,10/10/2025,General Church Support,Business,403,Merill Thring,501,601,Hamilton,Merill
+2,10,23444,102,204,Musical Equipment,301,12/1/2025,Food Pantry,Individual,404,Pippo Ulyet,501,601,Cathrine,Pippo
+1,12,11259,102,201,Food for Pantry,303,11/26/2025,Building Fund,Business,404,Emili Billing,501,601,Adaline,Emili
+3,11,17139,103,201,Musical Equipment,304,11/4/2025,General Church Support,Business,404,Brigham Splevings,502,601,Percy,Brigham
+2,10,21046,103,202,Retreat Center Rental,301,12/18/2025,Building Fund,Business,402,Tom Pacey,501,601,Pauly,Tom
+1,11,14032,103,204,Musical Equipment,301,11/11/2025,Building Fund,Individual,404,Mariya Roscoe,501,601,Lu,Mariya
+3,12,19705,103,203,Construction Materials,301,10/6/2025,Youth Ministry Support,Individual,402,Harriot Kix,501,601,Lanette,Harriot
+3,6,3485,103,203,Musical Equipment,304,12/29/2025,Building Fund,Business,401,Calvin Hacket,502,601,Rafi,Calvin
+2,11,14162,101,204,Construction Materials,302,12/7/2025,General Church Support,Business,404,Loria Filtness,502,601,Charil,Loria
+3,12,18325,103,204,Food for Pantry,301,10/5/2025,Food Pantry,Business,402,Ariel Petrichat,502,601,Carroll,Ariel
+1,6,13658,101,204,Retreat Center Rental,301,10/4/2025,Building Fund,Business,403,Kay Rosenzveig,501,601,Nicolais,Kay
+1,10,19662,103,202,Food for Pantry,304,12/30/2025,Building Fund,Business,401,Bernadene Mangion,502,601,Iain,Bernadene
+2,6,21834,102,201,Retreat Center Rental,302,11/25/2025,Building Fund,Business,404,Florri Horsted,501,601,Patton,Florri
+1,6,20569,102,201,Food for Pantry,301,11/5/2025,Youth Ministry Support,Business,401,Geneva Whitehall,502,601,Karina,Geneva
+1,7,7603,101,204,Food for Pantry,303,12/1/2025,Building Fund,Individual,402,Norry Gullen,502,601,Eben,Norry
+3,11,18644,102,203,Retreat Center Rental,303,12/22/2025,Building Fund,Business,403,Corenda Coultish,502,601,Mari,Corenda
+3,11,16897,103,204,Musical Equipment,302,10/11/2025,Youth Ministry Support,Individual,401,Judith Surmeyers,502,601,Tamiko,Judith
+3,10,7964,103,201,Food for Pantry,303,10/31/2025,Building Fund,Individual,404,Artur Boyet,501,601,Helga,Artur
+3,12,12295,101,201,Construction Materials,301,12/30/2025,Building Fund,Individual,403,Shelia Rown,502,601,Dedie,Shelia
+2,6,4590,102,203,Food for Pantry,304,10/27/2025,Youth Ministry Support,Business,404,Uriah McEneny,501,601,Dorian,Uriah
+3,11,19373,103,203,Construction Materials,301,10/1/2025,Youth Ministry Support,Business,404,Bunnie Staresmeare,502,601,Frederique,Bunnie
+3,11,13490,103,201,Retreat Center Rental,301,10/15/2025,Youth Ministry Support,Individual,404,Geoff Leverette,501,601,Dane,Geoff
+3,11,20461,101,201,Musical Equipment,303,11/4/2025,General Church Support,Business,402,Ludwig Harme,502,601,Kate,Ludwig
+1,12,22350,103,202,Food for Pantry,301,12/3/2025,Youth Ministry Support,Individual,403,Travis Wimmers,502,601,Brantley,Travis
+2,12,22675,103,203,Retreat Center Rental,304,11/17/2025,General Church Support,Business,401,Alberik Dumbreck,502,601,Mendie,Alberik
+2,6,3319,101,203,Musical Equipment,301,10/15/2025,General Church Support,Business,401,Callean Ollarenshaw,501,601,Penni,Callean
+2,7,21572,101,201,Musical Equipment,303,11/25/2025,Food Pantry,Individual,403,Edgar Friese,502,601,Barnebas,Edgar
+2,11,14880,101,201,Retreat Center Rental,301,9/22/2025,General Church Support,Individual,404,Caprice Eytel,501,601,Glen,Caprice
+2,6,24216,103,204,Musical Equipment,302,11/6/2025,Food Pantry,Individual,403,Aundrea Dansey,501,601,Iggie,Aundrea
+1,9,17506,103,204,Musical Equipment,301,10/23/2025,Youth Ministry Support,Business,403,Dilly Tipper,502,601,Jada,Dilly
+3,12,4721,103,202,Musical Equipment,302,12/3/2025,Youth Ministry Support,Individual,401,Leyla Rourke,502,601,Graehme,Leyla
+3,9,21155,102,202,Construction Materials,301,12/8/2025,Food Pantry,Business,404,Darsey Di Carli,501,601,Chantal,Darsey
+1,10,11844,102,204,Food for Pantry,302,12/21/2025,General Church Support,Business,404,Nicholas Youens,502,601,Karilynn,Nicholas
+3,8,3100,101,203,Retreat Center Rental,301,11/15/2025,General Church Support,Individual,401,Cheslie Teesdale,501,601,Cordie,Cheslie
+1,7,11523,103,202,Food for Pantry,304,12/1/2025,Youth Ministry Support,Business,403,Kari Cristea,502,601,Chan,Kari
+2,8,14278,103,201,Retreat Center Rental,303,11/4/2025,General Church Support,Business,403,Theadora O' Mullane,501,601,Kessiah,Theadora
+1,6,19988,101,202,Construction Materials,303,10/27/2025,Building Fund,Business,404,Burk Waylett,501,601,Winne,Burk
+1,7,20688,102,203,Retreat Center Rental,302,12/25/2025,Food Pantry,Individual,404,Carny Shoebottom,502,601,Sheila-kathryn,Carny
+1,7,23426,103,202,Food for Pantry,302,11/30/2025,Youth Ministry Support,Business,403,Lil Heams,502,601,Anatole,Lil
+1,12,8595,101,201,Construction Materials,303,10/21/2025,Food Pantry,Business,404,Bradney Sarfat,501,601,Bayard,Bradney
+2,12,14087,103,202,Food for Pantry,301,11/30/2025,General Church Support,Business,404,Pepi Leal,502,601,Camella,Pepi
+3,9,10916,102,204,Musical Equipment,301,10/15/2025,Youth Ministry Support,Individual,402,Wainwright Jedrzejczak,501,601,Brittni,Wainwright
+3,12,16592,101,202,Food for Pantry,304,10/4/2025,Food Pantry,Individual,404,Iain Ellerker,501,601,Mathe,Iain
+1,10,12058,103,202,Construction Materials,301,10/31/2025,Youth Ministry Support,Business,401,Emanuel Donoher,502,601,Zitella,Emanuel
+1,9,7224,101,202,Construction Materials,301,10/14/2025,Building Fund,Business,402,Tiffani McPhilip,502,601,Elwira,Tiffani
+2,11,7313,102,203,Musical Equipment,301,12/30/2025,Youth Ministry Support,Individual,403,Hilarius Burberow,502,601,Dana,Hilarius
+3,9,15466,102,201,Food for Pantry,302,10/23/2025,Building Fund,Individual,404,Kial Read,501,601,Lucine,Kial
+3,12,22743,101,202,Food for Pantry,304,11/4/2025,Building Fund,Individual,403,Alic Lomen,501,601,Anne,Alic
+2,6,14348,101,202,Construction Materials,301,9/29/2025,Food Pantry,Individual,403,Tracy Madge,501,601,Melantha,Tracy
+3,10,14913,102,201,Food for Pantry,304,11/29/2025,Building Fund,Individual,404,Caz Cossem,502,601,Kittie,Caz
+2,10,22336,103,203,Musical Equipment,303,10/9/2025,General Church Support,Business,401,Filide Polsin,501,601,Dela,Filide
+3,11,5689,103,204,Food for Pantry,302,10/31/2025,Food Pantry,Individual,404,Wells Parsonage,501,601,Duke,Wells
+1,9,24836,102,202,Food for Pantry,304,11/2/2025,Building Fund,Individual,403,Sue Bazylets,501,601,Rollie,Sue
+1,11,11058,101,203,Musical Equipment,301,10/5/2025,Youth Ministry Support,Individual,402,Orelie Vincent,502,601,Nolana,Orelie
+2,9,21734,103,204,Construction Materials,302,9/22/2025,Youth Ministry Support,Individual,404,Paulie Fone,501,601,Scottie,Paulie
+1,10,12684,101,203,Food for Pantry,302,10/3/2025,Building Fund,Individual,403,Binky Ricart,501,601,Elonore,Binky
+1,7,10719,101,203,Food for Pantry,302,12/7/2025,Building Fund,Business,403,Frederigo Bertelet,502,601,Hussein,Frederigo
+1,9,15430,101,203,Musical Equipment,302,12/3/2025,General Church Support,Business,403,Klaus Friedenbach,502,601,Elianora,Klaus
+2,7,23094,103,202,Retreat Center Rental,302,10/4/2025,General Church Support,Business,404,Ealasaid Dando,501,601,Stoddard,Ealasaid
+2,6,9609,103,202,Food for Pantry,304,11/10/2025,Building Fund,Individual,402,Ewell Dearth,502,601,Zondra,Ewell
+1,12,8094,101,201,Construction Materials,303,10/15/2025,Food Pantry,Business,404,Timmy Donne,502,601,Gilbertine,Timmy
+3,12,23408,102,202,Retreat Center Rental,304,11/12/2025,Building Fund,Individual,404,Creight Kleinhaut,501,601,Tamra,Creight
+2,9,3787,102,204,Food for Pantry,302,11/20/2025,General Church Support,Individual,404,Libbie McSkin,502,601,Bastian,Libbie
+3,11,4738,103,201,Retreat Center Rental,304,12/2/2025,Building Fund,Business,403,Torr Lago,502,601,Ansell,Torr
+2,6,24762,101,204,Musical Equipment,301,11/21/2025,Food Pantry,Business,402,Brandise Pierro,502,601,Sherwood,Brandise
+1,10,12394,103,204,Construction Materials,302,11/7/2025,Youth Ministry Support,Business,401,Verge Pashley,502,601,Marion,Verge
+3,6,20907,101,202,Construction Materials,303,11/13/2025,General Church Support,Business,402,Jacklyn Ganning,501,601,Alaric,Jacklyn
+3,8,24479,101,203,Food for Pantry,302,11/16/2025,Youth Ministry Support,Individual,402,Ole Hollingshead,502,601,Shanon,Ole
+3,9,4020,101,203,Food for Pantry,302,11/22/2025,Building Fund,Individual,404,Birk Redholes,501,601,Nadiya,Birk
+1,12,12364,103,201,Musical Equipment,302,11/7/2025,Building Fund,Business,403,Faydra Penhaleurack,501,601,Alvie,Faydra
+3,7,10574,102,201,Musical Equipment,303,12/25/2025,Food Pantry,Business,403,Mill Rizzetti,502,601,Frannie,Mill
+1,7,15364,102,202,Construction Materials,304,10/23/2025,Building Fund,Individual,402,Blondie McKenzie,501,601,Aubrey,Blondie
+2,11,20550,103,204,Food for Pantry,302,12/27/2025,Food Pantry,Business,404,Kaleena Bradborne,502,601,Becka,Kaleena
+1,9,9280,101,204,Construction Materials,303,11/27/2025,Youth Ministry Support,Business,401,Tate Lowerson,502,601,Bogart,Tate
+1,10,23972,103,204,Food for Pantry,302,10/23/2025,Building Fund,Business,403,Hedi Beetlestone,501,601,Daron,Hedi
+1,9,5588,103,203,Musical Equipment,304,12/16/2025,Youth Ministry Support,Business,402,Bernie Rogans,501,601,Calvin,Bernie
+2,8,15045,103,201,Food for Pantry,301,10/21/2025,Food Pantry,Individual,402,Gillian Lyvon,502,601,Edwina,Gillian
+1,7,5086,103,203,Musical Equipment,303,11/23/2025,Youth Ministry Support,Individual,401,Renato Stanier,501,601,Anabella,Renato
+3,12,20635,102,201,Retreat Center Rental,302,10/13/2025,Youth Ministry Support,Business,401,Alvis Normand,502,601,Raquel,Alvis
+1,7,13388,101,202,Food for Pantry,304,10/31/2025,Youth Ministry Support,Individual,401,Dorian Dunkerton,502,601,Marthe,Dorian
+2,6,4534,102,201,Musical Equipment,302,9/26/2025,Building Fund,Individual,404,Pippy Hanscombe,502,601,Shanna,Pippy
+1,7,23978,103,204,Construction Materials,304,9/29/2025,Building Fund,Business,403,Ban Doelle,502,601,Wenda,Ban
+3,12,16532,102,204,Retreat Center Rental,303,9/27/2025,Food Pantry,Business,404,Barney Rathbone,501,601,Blanca,Barney
+1,7,11793,102,202,Musical Equipment,302,12/24/2025,Food Pantry,Business,401,Tremayne Tidd,501,601,Paulette,Tremayne
+3,8,15179,103,202,Construction Materials,301,12/5/2025,Food Pantry,Individual,402,Dawna Covill,501,601,Riki,Dawna
+3,8,6304,102,202,Musical Equipment,301,12/28/2025,Food Pantry,Business,402,Roselia Liggett,501,601,Fern,Roselia
+1,12,20497,102,202,Retreat Center Rental,302,10/8/2025,Food Pantry,Individual,403,Floria Tukely,501,601,Rockwell,Floria
+3,6,18783,102,203,Musical Equipment,303,12/25/2025,Building Fund,Business,402,Symon Slobom,502,601,Charleen,Symon
+1,8,16507,101,204,Retreat Center Rental,303,12/23/2025,Food Pantry,Business,403,Sheela McGillecole,502,601,Renate,Sheela
+1,11,6261,101,202,Construction Materials,301,11/4/2025,Building Fund,Business,403,Ali Caves,501,601,Sallie,Ali
+3,10,20848,103,203,Construction Materials,301,11/12/2025,Youth Ministry Support,Individual,402,Zach Hasted,502,601,Garold,Zach
+1,6,22442,101,201,Retreat Center Rental,303,12/21/2025,Building Fund,Business,403,Humfried Bealton,502,601,Prue,Humfried
+1,8,16919,101,202,Construction Materials,302,10/30/2025,Youth Ministry Support,Business,403,Winslow Kasman,501,601,Cele,Winslow
+3,8,5657,103,204,Food for Pantry,304,9/30/2025,Building Fund,Business,404,Felicia Simenon,502,601,Decca,Felicia
+2,10,19275,102,204,Construction Materials,304,12/25/2025,Youth Ministry Support,Individual,402,Lemmie Wigsell,501,601,Durant,Lemmie
+2,11,12559,103,204,Food for Pantry,301,12/25/2025,Youth Ministry Support,Business,404,Jaymee Kahane,502,601,Marv,Jaymee
+3,12,24681,101,204,Musical Equipment,304,10/25/2025,Building Fund,Business,403,Ailee Gatiss,501,601,Conrade,Ailee
+3,8,9120,102,203,Retreat Center Rental,304,12/15/2025,Building Fund,Individual,404,Garwood Pumfrett,502,601,Robby,Garwood
+3,11,5815,101,201,Musical Equipment,301,12/1/2025,Food Pantry,Individual,401,Granthem Stanyer,501,601,Deidre,Granthem
+3,7,15437,102,201,Retreat Center Rental,301,10/30/2025,Youth Ministry Support,Individual,403,Carlie Bownd,502,601,Susette,Carlie
+1,12,17551,101,202,Construction Materials,304,12/11/2025,Food Pantry,Business,401,Jaquenette Castillou,501,601,Quintus,Jaquenette
+2,8,4578,102,204,Food for Pantry,301,12/24/2025,Food Pantry,Individual,403,Selene Killelea,502,601,Donaugh,Selene
+1,7,8358,103,203,Retreat Center Rental,302,11/29/2025,Youth Ministry Support,Business,401,Aurea Pyne,501,601,Rockie,Aurea
+2,7,4849,103,201,Construction Materials,303,11/8/2025,Youth Ministry Support,Individual,402,Aline Garahan,501,601,Jeane,Aline
+3,11,14256,101,204,Retreat Center Rental,303,9/29/2025,Youth Ministry Support,Business,401,Robbin Olesen,501,601,Mart,Robbin
+3,7,17407,102,201,Retreat Center Rental,301,11/13/2025,Youth Ministry Support,Individual,401,Ramsey MacAllester,502,601,Violante,Ramsey
+3,7,19493,102,202,Construction Materials,302,11/1/2025,Building Fund,Business,404,Vanya Pattisson,502,601,Alf,Vanya
+1,8,6663,101,203,Food for Pantry,304,11/7/2025,General Church Support,Business,403,Bernelle Foli,502,601,Kasper,Bernelle
+1,8,23996,101,204,Construction Materials,301,10/24/2025,Building Fund,Business,403,Ambrosius Snaith,501,601,Karolina,Ambrosius
+1,7,20976,103,201,Construction Materials,304,11/10/2025,General Church Support,Individual,403,Gerard Eastbrook,502,601,Ceil,Gerard
+1,10,7412,102,203,Food for Pantry,301,9/27/2025,General Church Support,Business,401,Ketti Sarge,502,601,Melly,Ketti
+3,6,8518,103,204,Construction Materials,304,10/22/2025,Building Fund,Individual,402,Fairleigh Broadis,501,601,Brooks,Fairleigh
+2,11,20009,101,202,Food for Pantry,304,10/1/2025,Food Pantry,Individual,403,Nolly Goldsack,501,601,Candy,Nolly
+3,11,14849,103,201,Musical Equipment,304,12/30/2025,General Church Support,Business,402,Tiphany Ship,502,601,Mureil,Tiphany
+3,6,21690,101,204,Musical Equipment,304,12/20/2025,Building Fund,Business,403,Keeley Bernade,501,601,Obed,Keeley
+1,8,22642,101,202,Food for Pantry,303,12/21/2025,Food Pantry,Business,402,Leela Storror,501,601,Constantin,Leela
+2,6,16162,103,204,Retreat Center Rental,303,11/25/2025,General Church Support,Individual,401,Krishna Persey,502,601,Aldous,Krishna
+1,6,3810,103,201,Musical Equipment,303,12/20/2025,General Church Support,Individual,401,Arney Placido,501,601,Rodolphe,Arney
+1,9,7521,101,201,Musical Equipment,302,11/18/2025,Youth Ministry Support,Individual,402,Elvin Bedome,501,601,Jaine,Elvin
+1,11,19937,102,204,Construction Materials,304,12/4/2025,Food Pantry,Business,403,Burgess Pirelli,501,601,Kellie,Burgess
+2,7,17372,103,204,Food for Pantry,303,12/29/2025,Food Pantry,Business,403,Jemie Sallery,501,601,Emlynn,Jemie
+1,9,15025,102,201,Construction Materials,304,10/9/2025,Food Pantry,Business,403,Wilone Biggadike,502,601,Oralla,Wilone
+1,12,3249,102,201,Food for Pantry,304,10/29/2025,General Church Support,Individual,401,Electra Plail,502,601,Kylie,Electra
+3,9,16662,101,201,Food for Pantry,304,10/29/2025,Building Fund,Individual,403,Johnette Tutchener,502,601,Clement,Johnette
+3,12,17306,101,202,Retreat Center Rental,302,11/15/2025,Building Fund,Business,402,Clementina Cleary,501,601,Davey,Clementina
+2,10,19827,103,204,Retreat Center Rental,301,10/22/2025,Youth Ministry Support,Individual,404,Sindee Chrstine,502,601,Carce,Sindee
+3,8,8041,102,202,Retreat Center Rental,303,9/26/2025,Youth Ministry Support,Individual,401,Pate Godfree,501,601,Maurine,Pate
+3,7,7329,101,201,Construction Materials,302,12/13/2025,General Church Support,Individual,401,Reg Kardos,502,601,Judie,Reg
+1,9,6792,102,203,Musical Equipment,302,9/27/2025,General Church Support,Individual,404,Gill Calam,501,601,Nikoletta,Gill
+2,8,3738,101,203,Musical Equipment,303,9/25/2025,Building Fund,Individual,401,Amity McGorley,502,601,Sinclare,Amity
+3,9,15845,102,202,Food for Pantry,301,10/25/2025,Youth Ministry Support,Individual,404,Pearl Dumbare,501,601,Quincy,Pearl
+1,10,14130,102,202,Food for Pantry,304,9/26/2025,Building Fund,Business,401,Yorke Leisk,501,601,Claybourne,Yorke
+2,9,9137,102,204,Food for Pantry,304,10/3/2025,General Church Support,Business,403,Anne-marie Collelton,501,601,Mignon,Anne-marie
+2,6,11994,103,201,Construction Materials,302,11/6/2025,Building Fund,Business,404,Fleur McCathy,501,601,Sebastian,Fleur
+1,12,15025,101,201,Retreat Center Rental,304,10/24/2025,Youth Ministry Support,Business,403,Barton Stedmond,501,601,Miles,Barton
+2,10,15725,103,201,Construction Materials,304,10/19/2025,Building Fund,Individual,401,Noah Kobiela,501,601,Gwenny,Noah
+1,6,8416,103,204,Food for Pantry,304,10/10/2025,Building Fund,Business,403,Cariotta Craddy,501,601,Lenka,Cariotta
+2,9,17922,102,204,Musical Equipment,304,11/11/2025,Youth Ministry Support,Business,402,Cristie Jestico,501,601,Georgia,Cristie
+1,6,20077,102,201,Construction Materials,302,11/17/2025,Building Fund,Business,401,Ludovico Schiersch,502,601,Maryellen,Ludovico
+3,12,24530,102,203,Retreat Center Rental,302,10/22/2025,General Church Support,Individual,404,Cybill Kirke,502,601,Rubin,Cybill
+1,6,7034,101,201,Retreat Center Rental,303,9/30/2025,General Church Support,Individual,403,Antonie Oakeshott,501,601,Minerva,Antonie
+1,10,11721,102,204,Musical Equipment,303,10/18/2025,General Church Support,Business,402,Sandy Ledington,501,601,Wandie,Sandy
+1,10,12334,102,201,Musical Equipment,301,12/27/2025,Food Pantry,Individual,401,Maxie Simenon,502,601,Emmalynn,Maxie
+2,12,11409,103,203,Retreat Center Rental,304,10/29/2025,Building Fund,Business,401,Lazaro Plumstead,501,601,Garvin,Lazaro
+2,8,8151,103,203,Retreat Center Rental,303,11/30/2025,Food Pantry,Individual,402,Nissie Ivankin,502,601,Wilfred,Nissie
+2,6,4579,103,202,Food for Pantry,302,12/10/2025,Youth Ministry Support,Individual,403,Farris Varah,501,601,Jerry,Farris
+2,11,3833,103,202,Food for Pantry,304,12/29/2025,Building Fund,Individual,404,Junina Spitaro,501,601,Fonz,Junina
+1,7,4079,101,204,Food for Pantry,303,12/16/2025,General Church Support,Business,403,Lydon Stones,501,601,Adrien,Lydon
+1,8,9649,103,202,Food for Pantry,301,9/24/2025,Building Fund,Business,404,Rosalynd Pryell,501,601,Amandie,Rosalynd
+2,8,12891,103,201,Construction Materials,301,10/14/2025,General Church Support,Business,403,Aloisia Body,501,601,Ainsley,Aloisia
+2,6,6557,103,204,Food for Pantry,304,11/23/2025,Building Fund,Business,403,Melisse Kullmann,502,601,Aurelia,Melisse
+1,11,20475,102,204,Retreat Center Rental,303,12/7/2025,Youth Ministry Support,Business,401,Gifford Densie,502,601,Filip,Gifford
+1,9,22936,103,203,Food for Pantry,302,10/6/2025,Youth Ministry Support,Business,403,Michell Trewin,501,601,Jillayne,Michell
+1,11,14877,103,203,Musical Equipment,302,11/10/2025,General Church Support,Individual,402,Kelsey Mace,501,601,Correy,Kelsey
+2,8,15569,103,204,Food for Pantry,302,12/22/2025,General Church Support,Individual,402,Rodie Ingle,502,601,Miguela,Rodie
+1,9,4613,103,203,Construction Materials,302,12/6/2025,Food Pantry,Business,404,Tabatha Duckels,501,601,Jose,Tabatha
+1,11,8277,103,203,Food for Pantry,302,9/28/2025,Food Pantry,Business,403,Colin Salsberg,502,601,Cam,Colin
+3,10,23294,101,203,Musical Equipment,304,12/28/2025,Building Fund,Individual,403,Barbe Garnam,502,601,Tate,Barbe
+2,10,16128,101,203,Construction Materials,304,10/15/2025,General Church Support,Individual,403,Crawford Baldwin,501,601,Chrystal,Crawford
+3,10,23895,102,203,Food for Pantry,302,11/26/2025,Building Fund,Business,404,Court Bosward,501,601,Amie,Court
+3,9,8075,102,201,Retreat Center Rental,301,12/15/2025,Food Pantry,Business,404,Giana Filipyev,501,601,Silva,Giana
+3,7,11818,101,202,Food for Pantry,303,11/27/2025,Building Fund,Individual,402,Esta Garmanson,502,601,Morten,Esta
+2,10,9301,103,201,Food for Pantry,302,10/22/2025,General Church Support,Individual,403,Layney Burl,502,601,Addie,Layney
+3,6,11243,103,201,Food for Pantry,301,11/11/2025,Building Fund,Individual,401,Julina Girodias,502,601,Wainwright,Julina
+2,6,4649,101,201,Construction Materials,303,11/6/2025,Youth Ministry Support,Business,403,Kathryn Batchelder,501,601,Guido,Kathryn
+3,11,18565,101,202,Construction Materials,304,12/25/2025,Youth Ministry Support,Individual,404,Ailis Goodrich,501,601,Solly,Ailis
+1,9,3348,101,204,Musical Equipment,303,11/20/2025,Food Pantry,Business,404,Godart Witchard,501,601,Sheelah,Godart
+2,6,9074,102,203,Food for Pantry,301,10/17/2025,General Church Support,Business,404,Ransom Edelheit,501,601,Evonne,Ransom
+2,12,13346,103,201,Construction Materials,301,10/17/2025,Food Pantry,Individual,402,Bekki MacCrachen,502,601,Cesya,Bekki
+2,9,15250,102,204,Food for Pantry,303,11/22/2025,General Church Support,Individual,403,Lennie Joney,501,601,Theresita,Lennie
+2,10,18975,103,203,Construction Materials,303,10/30/2025,General Church Support,Business,401,Leese Bowater,501,601,Elia,Leese
+1,10,24244,101,202,Musical Equipment,303,10/11/2025,General Church Support,Business,404,Irma Mitroshinov,502,601,Matty,Irma
+1,9,23796,102,203,Retreat Center Rental,301,11/19/2025,General Church Support,Individual,404,Junette Steuart,501,601,Lotte,Junette
+3,11,14268,101,204,Construction Materials,304,12/18/2025,Building Fund,Individual,404,Ruttger Gerkens,502,601,Klaus,Ruttger
+1,6,17812,101,201,Musical Equipment,302,11/1/2025,Building Fund,Individual,401,Quinn Demke,502,601,Gina,Quinn
+2,9,12623,101,202,Construction Materials,302,11/11/2025,Youth Ministry Support,Business,404,Cacilia Padden,502,601,Gussi,Cacilia
+2,11,22744,101,203,Retreat Center Rental,304,11/8/2025,General Church Support,Individual,402,Kay Bittlestone,501,601,Antonius,Kay
+1,12,24730,102,202,Food for Pantry,302,10/25/2025,Youth Ministry Support,Business,401,Sadella Fearnyough,502,601,Lindi,Sadella
+3,12,20638,102,202,Retreat Center Rental,304,12/13/2025,Building Fund,Individual,402,Timoteo Figgen,502,601,Ginger,Timoteo
+1,6,19892,102,202,Construction Materials,301,9/30/2025,General Church Support,Business,402,Marylinda Crush,502,601,Ellissa,Marylinda
+2,12,12449,101,201,Musical Equipment,303,12/27/2025,General Church Support,Business,402,Elana McNab,501,601,Pieter,Elana
+3,10,6287,101,204,Construction Materials,303,10/15/2025,General Church Support,Individual,402,Willdon Hollyland,501,601,Theobald,Willdon
+2,7,9125,103,201,Retreat Center Rental,302,11/7/2025,Food Pantry,Business,403,Drusilla Veitch,502,601,Danica,Drusilla
+3,11,8549,101,203,Retreat Center Rental,302,9/27/2025,Food Pantry,Business,401,Griz Hardingham,501,601,Mariana,Griz
+2,9,15927,103,201,Musical Equipment,304,10/7/2025,General Church Support,Business,401,Normand Oliveras,501,601,Clevie,Normand
+2,11,21964,103,203,Construction Materials,302,10/16/2025,Youth Ministry Support,Individual,402,Clarita Peagrim,502,601,Stephanus,Clarita
+1,8,12298,101,204,Musical Equipment,304,12/27/2025,Food Pantry,Individual,403,William Connikie,501,601,Pattin,William
+2,11,12178,103,201,Musical Equipment,301,9/24/2025,Youth Ministry Support,Business,402,Virgie Cross,501,601,Clem,Virgie
+2,12,14492,101,202,Construction Materials,302,10/16/2025,Building Fund,Business,404,Pate Elcock,502,601,Hedvig,Pate
+1,7,5268,101,204,Construction Materials,301,10/19/2025,Food Pantry,Individual,403,Nadeen Cotes,502,601,Borg,Nadeen
+1,9,9964,103,204,Construction Materials,301,10/20/2025,Youth Ministry Support,Business,403,Micki Bett,501,601,Quinn,Micki
+2,6,18968,102,204,Musical Equipment,304,10/17/2025,Youth Ministry Support,Business,401,Anestassia Jelks,501,601,Ilario,Anestassia
+1,9,8325,102,204,Food for Pantry,302,11/10/2025,General Church Support,Business,403,Jimmy Melpuss,501,601,Rafaela,Jimmy
+3,12,17261,103,204,Construction Materials,301,12/8/2025,Building Fund,Individual,403,Gaspard Klemenz,502,601,Christean,Gaspard
+1,12,11888,103,203,Construction Materials,303,10/11/2025,Youth Ministry Support,Individual,401,Konstanze Beebe,501,601,Eddy,Konstanze
+2,11,21586,101,203,Retreat Center Rental,304,10/1/2025,Youth Ministry Support,Business,401,Wynn Coulston,501,601,Lilli,Wynn
+1,9,14576,103,203,Food for Pantry,304,11/19/2025,General Church Support,Individual,402,Rosetta Dunaway,501,601,Merrili,Rosetta
+2,9,6328,101,202,Musical Equipment,302,10/22/2025,Youth Ministry Support,Business,402,Humfried Boatwright,502,601,Tera,Humfried
+1,9,22960,103,204,Construction Materials,304,12/8/2025,Food Pantry,Business,404,Domeniga Neathway,501,601,Nickolai,Domeniga
+3,6,23897,101,201,Retreat Center Rental,303,10/10/2025,Building Fund,Individual,404,Olivia Vsanelli,501,601,Sharon,Olivia
+2,12,10209,103,204,Construction Materials,303,10/22/2025,General Church Support,Business,402,Jen Speirs,502,601,Latrina,Jen
+1,7,7321,102,204,Food for Pantry,303,12/9/2025,Building Fund,Individual,404,Ly O'Brian,501,601,Nicola,Ly
+2,6,20179,101,203,Retreat Center Rental,301,10/13/2025,Building Fund,Individual,402,Fallon Spelsbury,502,601,Easter,Fallon
+1,9,17006,103,202,Retreat Center Rental,303,12/2/2025,General Church Support,Individual,402,Gabriela Panchin,501,601,Garv,Gabriela
+3,8,17666,101,202,Food for Pantry,302,12/11/2025,Youth Ministry Support,Individual,402,Wenona Honywill,501,601,Rosita,Wenona
+1,6,21524,102,203,Retreat Center Rental,303,12/2/2025,Youth Ministry Support,Business,404,Katrine Tilt,501,601,Jud,Katrine
+2,12,8402,102,201,Musical Equipment,304,11/22/2025,General Church Support,Business,403,Burgess Tomasicchio,501,601,Carlotta,Burgess
+2,9,12389,102,202,Food for Pantry,303,10/25/2025,Building Fund,Individual,402,Elka Cavanaugh,501,601,Rudiger,Elka
+3,11,24514,101,204,Retreat Center Rental,302,12/19/2025,Food Pantry,Individual,403,Gussie Chasson,502,601,Kellen,Gussie
+2,6,5390,101,203,Construction Materials,304,10/6/2025,Youth Ministry Support,Business,404,Sandye Stanistreet,501,601,Shepperd,Sandye
+3,9,23463,103,201,Retreat Center Rental,303,12/10/2025,Food Pantry,Business,401,Patrica Philippsohn,501,601,Jordon,Patrica
+3,8,5026,101,204,Food for Pantry,303,11/25/2025,Building Fund,Business,401,Abbey Theriot,502,601,Bobbe,Abbey
+3,12,15083,101,201,Food for Pantry,301,12/17/2025,Food Pantry,Business,404,Kamilah Binnall,502,601,Burke,Kamilah
+1,8,17763,102,204,Retreat Center Rental,301,11/8/2025,Building Fund,Individual,401,Temp Bromehed,502,601,Kerry,Temp
+1,12,15240,103,201,Musical Equipment,303,10/3/2025,General Church Support,Individual,402,Penny Digle,502,601,Devonne,Penny
+3,8,8739,102,202,Retreat Center Rental,301,11/20/2025,Food Pantry,Business,402,Norine Dongate,501,601,Jeannine,Norine
+2,9,6787,103,203,Musical Equipment,302,10/9/2025,Youth Ministry Support,Individual,402,Catlee Worvill,501,601,Ingmar,Catlee
+1,12,8230,102,201,Food for Pantry,304,11/22/2025,Food Pantry,Individual,401,Xerxes Aronov,502,601,Charlie,Xerxes
+2,11,15943,101,204,Musical Equipment,302,11/14/2025,Youth Ministry Support,Individual,401,Griswold Sall,501,601,Ashia,Griswold
+3,12,23616,102,201,Construction Materials,303,10/11/2025,Youth Ministry Support,Business,404,Karalee Sleath,502,601,Joey,Karalee
+1,12,23302,103,201,Construction Materials,302,9/22/2025,Building Fund,Business,401,Flynn Munn,502,601,Ingunna,Flynn
+3,10,23290,102,201,Musical Equipment,301,11/26/2025,General Church Support,Business,402,Corliss Cosgry,501,601,Lucienne,Corliss
+1,11,6001,102,203,Musical Equipment,302,10/4/2025,Youth Ministry Support,Business,404,Brittney Woolforde,501,601,Chico,Brittney
+2,7,6176,102,201,Food for Pantry,302,12/2/2025,Building Fund,Business,401,Leighton Vina,501,601,Ermanno,Leighton
+3,10,14728,102,203,Construction Materials,302,10/6/2025,Food Pantry,Business,402,Neron Huygen,502,601,Fabiano,Neron
+2,10,16550,101,202,Construction Materials,304,11/7/2025,General Church Support,Business,401,Nathaniel Annwyl,502,601,Jessica,Nathaniel
+1,9,6768,102,202,Food for Pantry,304,11/22/2025,Food Pantry,Individual,404,Davon Moodie,502,601,Noami,Davon
+3,9,4139,101,203,Food for Pantry,304,12/10/2025,Building Fund,Individual,401,Gwenore Jedraszczyk,502,601,Louie,Gwenore
+2,7,3557,103,201,Food for Pantry,302,10/18/2025,Building Fund,Individual,401,Petronia Dabell,502,601,Mirelle,Petronia

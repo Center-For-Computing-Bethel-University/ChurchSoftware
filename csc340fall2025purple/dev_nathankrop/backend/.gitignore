@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+*.log
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Google Cloud credentials (DO NOT COMMIT!)
+*.json
+
+# Byte-compiled and cache
+*.pkl
+*.db
+
+# Flask
+instance/
+*.sqlite
+
+# Coverage/test reports
+htmlcov/
+.coverage
+.tox/
+pytest_cache/
